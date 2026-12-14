@@ -1,0 +1,1316 @@
+{
+  "resources": {
+    "Python": [
+      {
+        "title": "Python Official Documentation & Tutorials",
+        "url": "https://docs.python.org/3/tutorial/",
+        "platform": "Python Software Foundation",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Python Programming Tutorial",
+        "url": "https://www.geeksforgeeks.org/python-programming-language/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Python Tutorial & Reference",
+        "url": "https://www.w3schools.com/python/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Scientific Computing with Python Curriculum",
+        "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 4
+      }
+    ],
+    "JavaScript": [
+      {
+        "title": "MDN JavaScript Developer Guide",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+        "platform": "MDN Web Docs",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "JavaScript Tutorial",
+        "url": "https://www.w3schools.com/js/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "JavaScript Algorithms and Data Structures",
+        "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 3
+      },
+      {
+        "title": "JavaScript Tutorial & Concepts",
+        "url": "https://www.geeksforgeeks.org/javascript/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "HTML": [
+      {
+        "title": "MDN HTML Documentation & Guides",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+        "platform": "MDN Web Docs",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "W3Schools HTML Tutorial",
+        "url": "https://www.w3schools.com/html/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Responsive Web Design & HTML Curriculum",
+        "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 3
+      },
+      {
+        "title": "HTML Tutorial & Reference",
+        "url": "https://www.geeksforgeeks.org/html-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "CSS": [
+      {
+        "title": "MDN CSS Documentation & Guides",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+        "platform": "MDN Web Docs",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "W3Schools CSS Tutorial",
+        "url": "https://www.w3schools.com/css/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "CSS & Responsive Design Guide",
+        "url": "https://www.freecodecamp.org/news/tag/css/",
+        "platform": "freeCodeCamp",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "CSS Tutorial & Reference",
+        "url": "https://www.geeksforgeeks.org/css-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "React": [
+      {
+        "title": "React Official Documentation",
+        "url": "https://react.dev/learn",
+        "platform": "React.dev",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "React Tutorials & Handbook",
+        "url": "https://www.freecodecamp.org/news/tag/react/",
+        "platform": "freeCodeCamp",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "W3Schools React Tutorial",
+        "url": "https://www.w3schools.com/react/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "ReactJS Tutorial",
+        "url": "https://www.geeksforgeeks.org/reactjs-tutorials/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "SQL": [
+      {
+        "title": "SQL Tutorial & Interactive Reference",
+        "url": "https://www.w3schools.com/sql/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "MySQL Reference Manual",
+        "url": "https://dev.mysql.com/doc/refman/en/",
+        "platform": "Oracle",
+        "type": "Documentation",
+        "priority": 2
+      },
+      {
+        "title": "SQL Tutorial & Database Queries",
+        "url": "https://www.geeksforgeeks.org/sql-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Relational Database Curriculum & SQL",
+        "url": "https://www.freecodecamp.org/learn/relational-database/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 4
+      }
+    ],
+    "Data Structures": [
+      {
+        "title": "Data Structures & Container Reference",
+        "url": "https://en.cppreference.com/w/cpp/container",
+        "platform": "cppreference",
+        "type": "Reference",
+        "priority": 1
+      },
+      {
+        "title": "Data Structures Complete Guide",
+        "url": "https://www.geeksforgeeks.org/data-structures/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Data Structures in JavaScript & Python",
+        "url": "https://www.freecodecamp.org/news/data-structures/",
+        "platform": "freeCodeCamp",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Data Structures & Algorithms Tutorial",
+        "url": "https://www.tutorialspoint.com/data_structures_algorithms/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "Algorithms": [
+      {
+        "title": "Standard Algorithms Reference & Analysis",
+        "url": "https://en.cppreference.com/w/cpp/algorithm",
+        "platform": "cppreference",
+        "type": "Reference",
+        "priority": 1
+      },
+      {
+        "title": "Analysis of Algorithms & Complete DSA Guide",
+        "url": "https://www.geeksforgeeks.org/fundamentals-of-algorithms/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Algorithms and Data Structures Curriculum",
+        "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 3
+      },
+      {
+        "title": "Design & Analysis of Algorithms Tutorial",
+        "url": "https://www.tutorialspoint.com/design_and_analysis_of_algorithms/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "Data Structures and Algorithms": [
+      {
+        "title": "Data Structures & Algorithms Reference",
+        "url": "https://en.cppreference.com/w/cpp/algorithm",
+        "platform": "cppreference",
+        "type": "Reference",
+        "priority": 1
+      },
+      {
+        "title": "Complete DSA Guide & Tutorials",
+        "url": "https://www.geeksforgeeks.org/data-structures/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Algorithms & Data Structures Curriculum",
+        "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+        "platform": "freeCodeCamp",
+        "type": "Course",
+        "priority": 3
+      },
+      {
+        "title": "Data Structures & Algorithms Tutorial",
+        "url": "https://www.tutorialspoint.com/data_structures_algorithms/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "Machine Learning": [
+      {
+        "title": "Google Machine Learning Crash Course",
+        "url": "https://developers.google.com/machine-learning/crash-course",
+        "platform": "Google Developers",
+        "type": "Course",
+        "priority": 1
+      },
+      {
+        "title": "Scikit-Learn Official User Guide & Tutorials",
+        "url": "https://scikit-learn.org/stable/tutorial/index.html",
+        "platform": "scikit-learn",
+        "type": "Documentation",
+        "priority": 2
+      },
+      {
+        "title": "Machine Learning Tutorial",
+        "url": "https://www.geeksforgeeks.org/machine-learning/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Machine Learning Specialization Resources",
+        "url": "https://www.deeplearning.ai/",
+        "platform": "DeepLearning.AI",
+        "type": "Course",
+        "priority": 4
+      }
+    ],
+    "Deep Learning": [
+      {
+        "title": "Deep Learning Specialization Resources",
+        "url": "https://www.deeplearning.ai/",
+        "platform": "DeepLearning.AI",
+        "type": "Course",
+        "priority": 1
+      },
+      {
+        "title": "Deep Learning Tutorial",
+        "url": "https://www.geeksforgeeks.org/deep-learning-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "TensorFlow Tutorials & Guide",
+        "url": "https://www.tensorflow.org/tutorials",
+        "platform": "Google",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Java": [
+      {
+        "title": "Java Official Documentation & Tutorials",
+        "url": "https://docs.oracle.com/en/java/",
+        "platform": "Oracle",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Java Tutorial",
+        "url": "https://www.w3schools.com/java/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Java Programming Language Guide",
+        "url": "https://www.geeksforgeeks.org/java/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Java Programming Course & Guides",
+        "url": "https://www.freecodecamp.org/news/tag/java/",
+        "platform": "freeCodeCamp",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "C++": [
+      {
+        "title": "C++ Reference & Tutorials",
+        "url": "https://en.cppreference.com/",
+        "platform": "cppreference",
+        "type": "Reference",
+        "priority": 1
+      },
+      {
+        "title": "C++ Tutorial",
+        "url": "https://www.w3schools.com/cpp/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "C++ Programming Language",
+        "url": "https://www.geeksforgeeks.org/c-plus-plus/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Learn C++ Interactive Guide",
+        "url": "https://www.learn-cpp.org/",
+        "platform": "learn-cpp.org",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "C": [
+      {
+        "title": "C Programming Guide",
+        "url": "https://www.learn-c.org/",
+        "platform": "learn-c.org",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "C Tutorial",
+        "url": "https://www.w3schools.com/c/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "C Programming Language Guide",
+        "url": "https://www.geeksforgeeks.org/c-programming-language/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "TypeScript": [
+      {
+        "title": "TypeScript Official Handbook",
+        "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+        "platform": "TypeScript",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "TypeScript Tutorial",
+        "url": "https://www.w3schools.com/typescript/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "TypeScript Tutorial & Reference",
+        "url": "https://www.geeksforgeeks.org/typescript/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Angular": [
+      {
+        "title": "Angular Official Documentation",
+        "url": "https://angular.dev/",
+        "platform": "Angular",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Angular Tutorial",
+        "url": "https://www.w3schools.com/angular/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Angular Tutorial & Concepts",
+        "url": "https://www.geeksforgeeks.org/angularjs/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Vue.js": [
+      {
+        "title": "Vue.js Official Guide & Documentation",
+        "url": "https://vuejs.org/guide/introduction.html",
+        "platform": "Vue.js",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Vue.js Tutorial",
+        "url": "https://www.w3schools.com/vue/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Vue.js Tutorial & Fundamentals",
+        "url": "https://www.geeksforgeeks.org/vue-js/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Next.js": [
+      {
+        "title": "Next.js Official Documentation",
+        "url": "https://nextjs.org/docs",
+        "platform": "Vercel",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Next.js Handbook & Tutorials",
+        "url": "https://www.freecodecamp.org/news/tag/nextjs/",
+        "platform": "freeCodeCamp",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Next.js Tutorial & Architecture",
+        "url": "https://www.geeksforgeeks.org/next-js/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Node.js": [
+      {
+        "title": "Node.js Official Documentation",
+        "url": "https://nodejs.org/en/docs/",
+        "platform": "Node.js",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Node.js Tutorial",
+        "url": "https://www.w3schools.com/nodejs/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Node.js Tutorial & Server Development",
+        "url": "https://www.geeksforgeeks.org/nodejs/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Express.js": [
+      {
+        "title": "Express.js Official Documentation",
+        "url": "https://expressjs.com/",
+        "platform": "OpenJS Foundation",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "MDN Express/Node.js Web Development",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs",
+        "platform": "MDN Web Docs",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Express.js Tutorial & Routing",
+        "url": "https://www.geeksforgeeks.org/express-js/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "FastAPI": [
+      {
+        "title": "FastAPI Official Documentation",
+        "url": "https://fastapi.tiangolo.com/tutorial/",
+        "platform": "FastAPI",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "FastAPI Tutorial & REST APIs",
+        "url": "https://www.geeksforgeeks.org/fastapi-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "FastAPI Tutorial",
+        "url": "https://www.tutorialspoint.com/fastapi/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Django": [
+      {
+        "title": "Django Official Documentation",
+        "url": "https://docs.djangoproject.com/en/stable/",
+        "platform": "Django Project",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Django Tutorial",
+        "url": "https://www.w3schools.com/django/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Django Tutorial & Web Development",
+        "url": "https://www.geeksforgeeks.org/django-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Flask": [
+      {
+        "title": "Flask Official Documentation",
+        "url": "https://flask.palletsprojects.com/",
+        "platform": "Pallets Project",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Flask Tutorial & Web Framework",
+        "url": "https://www.geeksforgeeks.org/flask-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Flask Tutorial",
+        "url": "https://www.tutorialspoint.com/flask/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "MongoDB": [
+      {
+        "title": "MongoDB Manual & University",
+        "url": "https://www.mongodb.com/docs/manual/",
+        "platform": "MongoDB",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "MongoDB Tutorial",
+        "url": "https://www.w3schools.com/mongodb/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "MongoDB Tutorial & NoSQL Queries",
+        "url": "https://www.geeksforgeeks.org/mongodb-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "MySQL": [
+      {
+        "title": "MySQL Reference Manual",
+        "url": "https://dev.mysql.com/doc/refman/en/",
+        "platform": "Oracle",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "MySQL Tutorial",
+        "url": "https://www.w3schools.com/mysql/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "MySQL Tutorial & Database Administration",
+        "url": "https://www.geeksforgeeks.org/mysql-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "PostgreSQL": [
+      {
+        "title": "PostgreSQL Official Documentation",
+        "url": "https://www.postgresql.org/docs/",
+        "platform": "PostgreSQL Global Development Group",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "PostgreSQL Tutorial",
+        "url": "https://www.w3schools.com/postgresql/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "PostgreSQL Tutorial & Advanced Queries",
+        "url": "https://www.geeksforgeeks.org/postgresql-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Database Management": [
+      {
+        "title": "Relational & NoSQL Database Concepts Guide",
+        "url": "https://dev.mysql.com/doc/refman/en/",
+        "platform": "Oracle",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "DBMS Tutorial & Fundamentals",
+        "url": "https://www.geeksforgeeks.org/dbms/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Database Management System Tutorial",
+        "url": "https://www.tutorialspoint.com/dbms/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "TensorFlow": [
+      {
+        "title": "TensorFlow Tutorials & Guide",
+        "url": "https://www.tensorflow.org/tutorials",
+        "platform": "Google",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "TensorFlow Tutorial",
+        "url": "https://www.w3schools.com/ai/ai_tensorflow_intro.asp",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "TensorFlow Tutorial & Deep Learning",
+        "url": "https://www.geeksforgeeks.org/tensorflow/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "PyTorch": [
+      {
+        "title": "PyTorch Official Tutorials",
+        "url": "https://pytorch.org/tutorials/",
+        "platform": "PyTorch",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "PyTorch Tutorial & Neural Networks",
+        "url": "https://www.geeksforgeeks.org/pytorch-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "PyTorch Tutorial",
+        "url": "https://www.tutorialspoint.com/pytorch/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Data Analytics": [
+      {
+        "title": "Pandas Data Analysis Guide",
+        "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+        "platform": "Pandas",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Pandas Tutorial",
+        "url": "https://www.w3schools.com/python/pandas/default.asp",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Data Analysis Tutorial & Methods",
+        "url": "https://www.geeksforgeeks.org/data-analysis-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Power BI": [
+      {
+        "title": "Microsoft Power BI Documentation",
+        "url": "https://learn.microsoft.com/en-us/power-bi/",
+        "platform": "Microsoft",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Power BI Tutorial & Visualizations",
+        "url": "https://www.geeksforgeeks.org/power-bi-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Power BI Tutorial",
+        "url": "https://www.tutorialspoint.com/power_bi/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Tableau": [
+      {
+        "title": "Tableau Starter Guide & Training",
+        "url": "https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm",
+        "platform": "Tableau",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "Tableau Tutorial & Dashboards",
+        "url": "https://www.geeksforgeeks.org/tableau-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Tableau Tutorial",
+        "url": "https://www.tutorialspoint.com/tableau/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "AWS": [
+      {
+        "title": "AWS Getting Started & Skill Builder",
+        "url": "https://aws.amazon.com/getting-started/",
+        "platform": "Amazon Web Services",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "AWS Tutorial & Cloud Services",
+        "url": "https://www.geeksforgeeks.org/aws-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Amazon Web Services Tutorial",
+        "url": "https://www.tutorialspoint.com/amazon_web_services/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Azure": [
+      {
+        "title": "Microsoft Azure Documentation & Learning",
+        "url": "https://learn.microsoft.com/en-us/azure/",
+        "platform": "Microsoft",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Microsoft Azure Tutorial & Cloud Solutions",
+        "url": "https://www.geeksforgeeks.org/microsoft-azure/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Microsoft Azure Tutorial",
+        "url": "https://www.tutorialspoint.com/microsoft_azure/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Google Cloud": [
+      {
+        "title": "Google Cloud Documentation & Guides",
+        "url": "https://cloud.google.com/docs",
+        "platform": "Google Cloud",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Google Cloud Platform Tutorial",
+        "url": "https://www.geeksforgeeks.org/google-cloud-platform/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Google Cloud Platform Tutorial",
+        "url": "https://www.tutorialspoint.com/google_cloud_platform/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Docker": [
+      {
+        "title": "Docker Official Documentation",
+        "url": "https://docs.docker.com/get-started/",
+        "platform": "Docker",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Docker Tutorial",
+        "url": "https://www.w3schools.com/docker/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Docker Tutorial & Containers",
+        "url": "https://www.geeksforgeeks.org/docker-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Kubernetes": [
+      {
+        "title": "Kubernetes Official Documentation",
+        "url": "https://kubernetes.io/docs/home/",
+        "platform": "Cloud Native Computing Foundation",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Kubernetes Tutorial & Orchestration",
+        "url": "https://www.geeksforgeeks.org/kubernetes/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Kubernetes Tutorial",
+        "url": "https://www.tutorialspoint.com/kubernetes/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "CI/CD": [
+      {
+        "title": "GitHub Actions & CI/CD Workflow Documentation",
+        "url": "https://docs.github.com/en/actions",
+        "platform": "GitHub Docs",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "CI/CD Pipeline Tutorial & Concepts",
+        "url": "https://www.geeksforgeeks.org/continuous-integration-and-continuous-deployment-ci-cd/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "CI/CD Pipeline Tutorial",
+        "url": "https://www.tutorialspoint.com/continuous_integration/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Git": [
+      {
+        "title": "Pro Git Book & Official Reference",
+        "url": "https://git-scm.com/doc",
+        "platform": "Git SCM",
+        "type": "Book",
+        "priority": 1
+      },
+      {
+        "title": "Git Tutorial",
+        "url": "https://www.w3schools.com/git/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Git Tutorial & Version Control",
+        "url": "https://www.geeksforgeeks.org/git-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      },
+      {
+        "title": "Atlassian Git Tutorial & Workflows",
+        "url": "https://www.atlassian.com/git/tutorials",
+        "platform": "Atlassian",
+        "type": "Tutorial",
+        "priority": 4
+      }
+    ],
+    "Linux": [
+      {
+        "title": "Linux Kernel & System Documentation",
+        "url": "https://www.kernel.org/doc/html/latest/",
+        "platform": "Linux Kernel Organization",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Linux Commands & Basics Tutorial",
+        "url": "https://www.geeksforgeeks.org/linux-basics/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Linux Operating System Concepts",
+        "url": "https://www.tutorialspoint.com/operating_system/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "REST API": [
+      {
+        "title": "MDN RESTful Web API Guide",
+        "url": "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+        "platform": "MDN Web Docs",
+        "type": "Guide",
+        "priority": 1
+      },
+      {
+        "title": "REST API Introduction & Design",
+        "url": "https://www.geeksforgeeks.org/rest-api-introduction/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "RESTful Web Services Tutorial",
+        "url": "https://www.tutorialspoint.com/restful/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Frontend Development": [
+      {
+        "title": "MDN Front-End Developer Curriculum",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Front-end_web_developer",
+        "platform": "MDN Web Docs",
+        "type": "Curriculum",
+        "priority": 1
+      },
+      {
+        "title": "Front End Web Development Guide",
+        "url": "https://www.w3schools.com/whatis/whatis_frontenddev.asp",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Frontend Development Complete Guide",
+        "url": "https://www.geeksforgeeks.org/front-end-development/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Backend Development": [
+      {
+        "title": "MDN Server-Side Web Development",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn/Server-side",
+        "platform": "MDN Web Docs",
+        "type": "Curriculum",
+        "priority": 1
+      },
+      {
+        "title": "Backend Development Complete Guide",
+        "url": "https://www.geeksforgeeks.org/backend-development/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      }
+    ],
+    "Full Stack Development": [
+      {
+        "title": "MDN Complete Web Development Path",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn",
+        "platform": "MDN Web Docs",
+        "type": "Curriculum",
+        "priority": 1
+      },
+      {
+        "title": "Full Stack Development Complete Guide",
+        "url": "https://www.geeksforgeeks.org/full-stack-development/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      }
+    ],
+    "Flutter": [
+      {
+        "title": "Flutter Documentation & Codelabs",
+        "url": "https://docs.flutter.dev/",
+        "platform": "Google",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Flutter Tutorial & Mobile Apps",
+        "url": "https://www.geeksforgeeks.org/flutter-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Flutter Tutorial",
+        "url": "https://www.tutorialspoint.com/flutter/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Dart": [
+      {
+        "title": "Dart Programming Language Guide",
+        "url": "https://dart.dev/guides",
+        "platform": "Google",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Dart Tutorial & Concepts",
+        "url": "https://www.geeksforgeeks.org/dart-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Dart Programming Tutorial",
+        "url": "https://www.tutorialspoint.com/dart_programming/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Mobile Application Development": [
+      {
+        "title": "Android & Cross-Platform Developer Guides",
+        "url": "https://developer.android.com/guide",
+        "platform": "Google",
+        "type": "Guide",
+        "priority": 1
+      },
+      {
+        "title": "Android App Development Tutorial",
+        "url": "https://www.geeksforgeeks.org/android-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Mobile App Development Concepts",
+        "url": "https://www.tutorialspoint.com/mobile_development_tutorials.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Unit Testing": [
+      {
+        "title": "PyTest Official Documentation",
+        "url": "https://docs.pytest.org/en/stable/",
+        "platform": "pytest Development Team",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "Unit Testing in Software Engineering",
+        "url": "https://www.geeksforgeeks.org/unit-testing-software-testing/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Unit Testing Concepts & Frameworks",
+        "url": "https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Debugging": [
+      {
+        "title": "Systematic Software Debugging Guide",
+        "url": "https://code.visualstudio.com/docs/editor/debugging",
+        "platform": "Microsoft",
+        "type": "Guide",
+        "priority": 1
+      },
+      {
+        "title": "Debugging Techniques & Tools",
+        "url": "https://www.geeksforgeeks.org/debugging-in-software-engineering/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      }
+    ],
+    "Object-Oriented Programming": [
+      {
+        "title": "Object-Oriented Programming Concepts Tutorial",
+        "url": "https://docs.oracle.com/javase/tutorial/java/concepts/",
+        "platform": "Oracle",
+        "type": "Tutorial",
+        "priority": 1
+      },
+      {
+        "title": "OOPs Concepts & Principles",
+        "url": "https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Object-Oriented Principles Tutorial",
+        "url": "https://www.tutorialspoint.com/object_oriented_analysis_design/ooad_object_oriented_principles.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Cybersecurity": [
+      {
+        "title": "NIST Cybersecurity Framework",
+        "url": "https://www.nist.gov/cyberframework",
+        "platform": "NIST",
+        "type": "Framework",
+        "priority": 1
+      },
+      {
+        "title": "Cyber Security Tutorial & Principles",
+        "url": "https://www.geeksforgeeks.org/cyber-security-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Fundamentals of Cyber Security",
+        "url": "https://www.tutorialspoint.com/fundamentals_of_cyber_security/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Cloud Computing": [
+      {
+        "title": "AWS Cloud Computing Concepts",
+        "url": "https://aws.amazon.com/what-is-cloud-computing/",
+        "platform": "AWS",
+        "type": "Guide",
+        "priority": 1
+      },
+      {
+        "title": "Cloud Computing Tutorial & Models",
+        "url": "https://www.geeksforgeeks.org/cloud-computing/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Cloud Computing Tutorial",
+        "url": "https://www.tutorialspoint.com/cloud_computing/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "DevOps": [
+      {
+        "title": "What is DevOps? Concepts and Practice",
+        "url": "https://aws.amazon.com/devops/what-is-devops/",
+        "platform": "AWS",
+        "type": "Guide",
+        "priority": 1
+      },
+      {
+        "title": "DevOps Tutorial & Practices",
+        "url": "https://www.geeksforgeeks.org/devops-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "DevOps Tutorial",
+        "url": "https://www.tutorialspoint.com/devops/index.htm",
+        "platform": "TutorialsPoint",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ],
+    "Microsoft Excel": [
+      {
+        "title": "Microsoft Excel Official Training & Support",
+        "url": "https://support.microsoft.com/en-us/excel",
+        "platform": "Microsoft",
+        "type": "Documentation",
+        "priority": 1
+      },
+      {
+        "title": "W3Schools Excel Tutorial",
+        "url": "https://www.w3schools.com/excel/",
+        "platform": "W3Schools",
+        "type": "Tutorial",
+        "priority": 2
+      },
+      {
+        "title": "Excel Tutorial & Functions",
+        "url": "https://www.geeksforgeeks.org/excel-tutorial/",
+        "platform": "GeeksforGeeks",
+        "type": "Tutorial",
+        "priority": 3
+      }
+    ]
+  }
+}

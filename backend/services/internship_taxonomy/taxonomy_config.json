@@ -1,0 +1,1830 @@
+{
+  "taxonomy_version": "1.0",
+  "updated_at": "2026-10-07",
+  "domains": [
+    {
+      "name": "Computer Science & IT",
+      "subdomains": [
+        {
+          "name": "Software Development",
+          "role_families": [
+            {
+              "name": "Web Development",
+              "keywords": [
+                "web development",
+                "web developer",
+                "frontend",
+                "backend",
+                "full stack",
+                "fullstack",
+                "html",
+                "css",
+                "javascript",
+                "react",
+                "node.js",
+                "angular",
+                "vue"
+              ],
+              "synonyms": [
+                "web dev",
+                "ui developer",
+                "web engineering"
+              ],
+              "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "Node.js",
+                "Vue.js",
+                "Angular",
+                "Next.js"
+              ]
+            },
+            {
+              "name": "Backend Development",
+              "keywords": [
+                "backend",
+                "back-end",
+                "python developer",
+                "java developer",
+                "c++",
+                "fastapi",
+                "django",
+                "express",
+                "spring boot",
+                "rest api",
+                "graphql"
+              ],
+              "synonyms": [
+                "server-side developer",
+                "api engineer"
+              ],
+              "skills": [
+                "Python",
+                "Java",
+                "C++",
+                "Node.js",
+                "FastAPI",
+                "Django",
+                "Spring Boot",
+                "PostgreSQL",
+                "MongoDB",
+                "REST API"
+              ]
+            },
+            {
+              "name": "Frontend Development",
+              "keywords": [
+                "frontend",
+                "front-end",
+                "ui developer",
+                "react",
+                "vue",
+                "angular",
+                "javascript",
+                "typescript",
+                "tailwind"
+              ],
+              "synonyms": [
+                "client-side engineer",
+                "ui engineer"
+              ],
+              "skills": [
+                "React",
+                "JavaScript",
+                "TypeScript",
+                "HTML5",
+                "CSS3",
+                "Tailwind CSS",
+                "Redux"
+              ]
+            },
+            {
+              "name": "Full Stack Development",
+              "keywords": [
+                "full stack",
+                "fullstack",
+                "mern",
+                "mean",
+                "full stack engineer"
+              ],
+              "synonyms": [
+                "fullstack developer"
+              ],
+              "skills": [
+                "React",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "TypeScript",
+                "Python",
+                "PostgreSQL"
+              ]
+            },
+            {
+              "name": "Mobile Development",
+              "keywords": [
+                "mobile",
+                "android",
+                "ios",
+                "flutter",
+                "react native",
+                "swift",
+                "kotlin",
+                "mobile developer"
+              ],
+              "synonyms": [
+                "app developer",
+                "mobile app engineer"
+              ],
+              "skills": [
+                "Flutter",
+                "React Native",
+                "Android Studio",
+                "Kotlin",
+                "Swift",
+                "iOS Development"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI & Data Science",
+          "role_families": [
+            {
+              "name": "Machine Learning",
+              "keywords": [
+                "machine learning",
+                "ml engineer",
+                "deep learning",
+                "tensorflow",
+                "pytorch",
+                "scikit-learn",
+                "neural networks"
+              ],
+              "synonyms": [
+                "ml developer",
+                "ai engineer"
+              ],
+              "skills": [
+                "Python",
+                "Machine Learning",
+                "PyTorch",
+                "TensorFlow",
+                "Scikit-Learn",
+                "Pandas",
+                "NumPy"
+              ]
+            },
+            {
+              "name": "Data Analytics",
+              "keywords": [
+                "data analyst",
+                "business analyst",
+                "powerbi",
+                "tableau",
+                "sql analyst",
+                "data analytics",
+                "excel analyst"
+              ],
+              "synonyms": [
+                "bi analyst",
+                "data reporting analyst"
+              ],
+              "skills": [
+                "SQL",
+                "Python",
+                "PowerBI",
+                "Tableau",
+                "Excel",
+                "Data Analysis",
+                "Pandas"
+              ]
+            },
+            {
+              "name": "Data Science",
+              "keywords": [
+                "data science",
+                "data scientist",
+                "predictive modeling",
+                "statistical modeling",
+                "r programming"
+              ],
+              "synonyms": [
+                "quantitative analyst",
+                "data science researcher"
+              ],
+              "skills": [
+                "Python",
+                "R",
+                "Data Science",
+                "Statistics",
+                "SQL",
+                "Machine Learning"
+              ]
+            },
+            {
+              "name": "Natural Language Processing",
+              "keywords": [
+                "nlp",
+                "natural language processing",
+                "llm",
+                "generative ai",
+                "text mining",
+                "bert",
+                "gpt",
+                "langchain"
+              ],
+              "synonyms": [
+                "computational linguist",
+                "llm engineer"
+              ],
+              "skills": [
+                "Python",
+                "NLP",
+                "Hugging Face",
+                "PyTorch",
+                "LangChain",
+                "LLM"
+              ]
+            },
+            {
+              "name": "Computer Vision",
+              "keywords": [
+                "computer vision",
+                "opencv",
+                "object detection",
+                "image processing",
+                "yolo"
+              ],
+              "synonyms": [
+                "vision engineer",
+                "image processing researcher"
+              ],
+              "skills": [
+                "Python",
+                "OpenCV",
+                "PyTorch",
+                "Computer Vision",
+                "YOLO"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cloud & DevOps",
+          "role_families": [
+            {
+              "name": "Cloud Engineering",
+              "keywords": [
+                "cloud",
+                "aws",
+                "azure",
+                "gcp",
+                "cloud engineer",
+                "serverless"
+              ],
+              "synonyms": [
+                "cloud administrator",
+                "cloud architect intern"
+              ],
+              "skills": [
+                "AWS",
+                "Azure",
+                "GCP",
+                "Linux",
+                "Cloud Computing",
+                "Docker"
+              ]
+            },
+            {
+              "name": "DevOps & SRE",
+              "keywords": [
+                "devops",
+                "ci/cd",
+                "docker",
+                "kubernetes",
+                "terraform",
+                "site reliability",
+                "ansible"
+              ],
+              "synonyms": [
+                "sre intern",
+                "infrastructure engineer"
+              ],
+              "skills": [
+                "Docker",
+                "Kubernetes",
+                "CI/CD",
+                "Terraform",
+                "Linux",
+                "Git",
+                "Bash"
+              ]
+            },
+            {
+              "name": "Cybersecurity",
+              "keywords": [
+                "cybersecurity",
+                "security",
+                "soc analyst",
+                "penetration testing",
+                "infosec",
+                "network security",
+                "wireshark"
+              ],
+              "synonyms": [
+                "security analyst",
+                "ethical hacker intern"
+              ],
+              "skills": [
+                "Network Security",
+                "Linux",
+                "Wireshark",
+                "Penetration Testing",
+                "SIEM",
+                "Cybersecurity"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Electronics & Electrical Engineering",
+      "subdomains": [
+        {
+          "name": "Embedded Systems & VLSI",
+          "role_families": [
+            {
+              "name": "Embedded Systems",
+              "keywords": [
+                "embedded systems",
+                "embedded engineer",
+                "microcontroller",
+                "arduino",
+                "raspberry pi",
+                "embedded c",
+                "rtos"
+              ],
+              "synonyms": [
+                "firmware engineer",
+                "embedded developer"
+              ],
+              "skills": [
+                "Embedded C",
+                "Microcontrollers",
+                "RTOS",
+                "Arduino",
+                "C/C++",
+                "Circuit Design"
+              ]
+            },
+            {
+              "name": "VLSI & ASIC Design",
+              "keywords": [
+                "vlsi",
+                "asic",
+                "fpga",
+                "verilog",
+                "systemverilog",
+                "cadence",
+                "synopsys",
+                "rtl design"
+              ],
+              "synonyms": [
+                "chip design intern",
+                "semiconductor designer"
+              ],
+              "skills": [
+                "Verilog",
+                "SystemVerilog",
+                "FPGA",
+                "VLSI",
+                "RTL Design",
+                "Digital Design"
+              ]
+            },
+            {
+              "name": "PCB & Hardware Design",
+              "keywords": [
+                "pcb design",
+                "hardware design",
+                "altium",
+                "kicad",
+                "circuit design",
+                "schematic"
+              ],
+              "synonyms": [
+                "electronics hardware intern"
+              ],
+              "skills": [
+                "Altium Designer",
+                "KiCad",
+                "PCB Design",
+                "Circuit Analysis",
+                "Soldering"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Power Systems & Automation",
+          "role_families": [
+            {
+              "name": "Power Systems & Renewable Energy",
+              "keywords": [
+                "power systems",
+                "electrical engineer",
+                "high voltage",
+                "smart grid",
+                "solar power",
+                "wind energy"
+              ],
+              "synonyms": [
+                "electrical grid intern"
+              ],
+              "skills": [
+                "Electrical Systems",
+                "MATLAB",
+                "Power Electronics",
+                "Circuit Simulation"
+              ]
+            },
+            {
+              "name": "Robotics & Control Systems",
+              "keywords": [
+                "control systems",
+                "plc",
+                "scada",
+                "automation",
+                "robotics",
+                "mechatronics"
+              ],
+              "synonyms": [
+                "industrial automation intern"
+              ],
+              "skills": [
+                "PLC Programming",
+                "MATLAB/Simulink",
+                "Control Theory",
+                "Sensors & Actuators"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Engineering",
+      "subdomains": [
+        {
+          "name": "Mechanical Design & Manufacturing",
+          "role_families": [
+            {
+              "name": "Mechanical Design & CAD",
+              "keywords": [
+                "mechanical design",
+                "cad",
+                "solidworks",
+                "catia",
+                "autocad",
+                "ansys",
+                "3d modeling"
+              ],
+              "synonyms": [
+                "design engineer intern",
+                "cad draftsman"
+              ],
+              "skills": [
+                "SolidWorks",
+                "AutoCAD",
+                "CATIA",
+                "ANSYS",
+                "GD&T",
+                "3D CAD"
+              ]
+            },
+            {
+              "name": "Manufacturing & Production",
+              "keywords": [
+                "manufacturing",
+                "production",
+                "cnc",
+                "machining",
+                "cam",
+                "industrial engineering",
+                "quality control"
+              ],
+              "synonyms": [
+                "plant engineering intern",
+                "process engineer"
+              ],
+              "skills": [
+                "Manufacturing Processes",
+                "CNC Programming",
+                "Quality Management",
+                "CAM"
+              ]
+            },
+            {
+              "name": "Automotive & Thermal Engineering",
+              "keywords": [
+                "automotive",
+                "vehicle design",
+                "thermal engineering",
+                "hvac",
+                "ic engines",
+                "heat transfer",
+                "cfd"
+              ],
+              "synonyms": [
+                "automotive engineer intern",
+                "thermal analyst"
+              ],
+              "skills": [
+                "CFD",
+                "Thermal Analysis",
+                "AutoCAD",
+                "HVAC",
+                "Thermodynamics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Civil Engineering & Architecture",
+      "subdomains": [
+        {
+          "name": "Structural & Construction Engineering",
+          "role_families": [
+            {
+              "name": "Structural Engineering",
+              "keywords": [
+                "structural engineering",
+                "staad.pro",
+                "etabs",
+                "concrete design",
+                "steel structures",
+                "structural analysis"
+              ],
+              "synonyms": [
+                "structural designer intern"
+              ],
+              "skills": [
+                "STAAD.Pro",
+                "ETABS",
+                "AutoCAD",
+                "Structural Analysis",
+                "Concrete Design"
+              ]
+            },
+            {
+              "name": "Construction Management",
+              "keywords": [
+                "construction management",
+                "site engineering",
+                "estimation",
+                "surveying",
+                "primavera",
+                "building construction"
+              ],
+              "synonyms": [
+                "site engineer intern",
+                "civil site supervisor"
+              ],
+              "skills": [
+                "Site Supervision",
+                "AutoCAD",
+                "Quantity Surveying",
+                "Project Scheduling",
+                "Cost Estimation"
+              ]
+            },
+            {
+              "name": "Architecture & Urban Planning",
+              "keywords": [
+                "architecture",
+                "architectural design",
+                "revit",
+                "sketchup",
+                "urban planning",
+                "bim",
+                "interior design"
+              ],
+              "synonyms": [
+                "architect intern",
+                "urban designer"
+              ],
+              "skills": [
+                "Revit",
+                "SketchUp",
+                "AutoCAD",
+                "BIM",
+                "Architectural Drafting",
+                "3D Rendering"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chemical Engineering",
+      "subdomains": [
+        {
+          "name": "Process & Industrial Chemistry",
+          "role_families": [
+            {
+              "name": "Process Engineering",
+              "keywords": [
+                "process engineering",
+                "chemical process",
+                "aspen plus",
+                "petrochemical",
+                "reaction engineering",
+                "mass transfer"
+              ],
+              "synonyms": [
+                "chemical plant intern",
+                "process optimization intern"
+              ],
+              "skills": [
+                "Aspen Plus",
+                "Process Design",
+                "Fluid Mechanics",
+                "Heat & Mass Transfer",
+                "Chemical Safety"
+              ]
+            },
+            {
+              "name": "Materials & Industrial Chemistry",
+              "keywords": [
+                "materials engineering",
+                "polymer",
+                "industrial chemistry",
+                "catalysis",
+                "process safety"
+              ],
+              "synonyms": [
+                "chemical researcher intern"
+              ],
+              "skills": [
+                "Materials Testing",
+                "Chemical Analysis",
+                "Lab Operations",
+                "Process Safety"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Biotechnology & Life Sciences",
+      "subdomains": [
+        {
+          "name": "Biological Research & Bioinformatics",
+          "role_families": [
+            {
+              "name": "Biotechnology & Molecular Biology",
+              "keywords": [
+                "biotechnology",
+                "microbiology",
+                "molecular biology",
+                "pcr",
+                "genetics",
+                "biochemistry",
+                "cell culture"
+              ],
+              "synonyms": [
+                "biotech lab intern",
+                "life science researcher"
+              ],
+              "skills": [
+                "PCR",
+                "Cell Culture",
+                "DNA/RNA Extraction",
+                "Microbiology",
+                "Gel Electrophoresis"
+              ]
+            },
+            {
+              "name": "Bioinformatics & Computational Biology",
+              "keywords": [
+                "bioinformatics",
+                "sequence analysis",
+                "genomics",
+                "blast",
+                "biopython",
+                "computational biology"
+              ],
+              "synonyms": [
+                "genomics analyst intern"
+              ],
+              "skills": [
+                "Python",
+                "R",
+                "Bioinformatics",
+                "Genomics",
+                "BLAST",
+                "Biopython"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Healthcare & Medical",
+      "subdomains": [
+        {
+          "name": "Healthcare Operations & Informatics",
+          "role_families": [
+            {
+              "name": "Health Informatics & Healthcare Data",
+              "keywords": [
+                "health informatics",
+                "healthcare data",
+                "medical data",
+                "electronic health records",
+                "ehr",
+                "hipaa",
+                "healthcare analytics"
+              ],
+              "synonyms": [
+                "medical informatics intern"
+              ],
+              "skills": [
+                "Healthcare Data Analysis",
+                "SQL",
+                "EHR Systems",
+                "Data Management",
+                "HIPAA Compliance"
+              ]
+            },
+            {
+              "name": "Hospital Operations & Clinical Research",
+              "keywords": [
+                "hospital operations",
+                "healthcare administration",
+                "clinical research",
+                "public health",
+                "medical devices"
+              ],
+              "synonyms": [
+                "clinical coordinator intern",
+                "healthcare admin intern"
+              ],
+              "skills": [
+                "Clinical Research Protocols",
+                "Healthcare Administration",
+                "Patient Coordination",
+                "Medical Documentation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pharmaceutical & Pharma",
+      "subdomains": [
+        {
+          "name": "Drug Research & Quality Assurance",
+          "role_families": [
+            {
+              "name": "Pharmaceutical Research & Quality Control",
+              "keywords": [
+                "pharmaceutical",
+                "pharma",
+                "drug discovery",
+                "hplc",
+                "quality control",
+                "quality assurance",
+                "formulation"
+              ],
+              "synonyms": [
+                "qc chemist intern",
+                "pharma research intern"
+              ],
+              "skills": [
+                "HPLC",
+                "GMP Compliance",
+                "Analytical Chemistry",
+                "Quality Control",
+                "Formulation"
+              ]
+            },
+            {
+              "name": "Regulatory Affairs & Pharmacovigilance",
+              "keywords": [
+                "regulatory affairs",
+                "pharmacovigilance",
+                "drug safety",
+                "clinical trials",
+                "fda documentation"
+              ],
+              "synonyms": [
+                "drug safety intern"
+              ],
+              "skills": [
+                "Regulatory Documentation",
+                "Pharmacovigilance",
+                "Clinical Trial Protocol",
+                "FDA Guidelines"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business & Management",
+      "subdomains": [
+        {
+          "name": "Business Strategy & Operations",
+          "role_families": [
+            {
+              "name": "Business Analysis",
+              "keywords": [
+                "business analyst",
+                "business analysis",
+                "requirements gathering",
+                "process mapping",
+                "gap analysis",
+                "agile"
+              ],
+              "synonyms": [
+                "ba intern",
+                "business process analyst"
+              ],
+              "skills": [
+                "Business Analysis",
+                "SQL",
+                "Excel",
+                "Process Mapping",
+                "Jira",
+                "Requirements Gathering"
+              ]
+            },
+            {
+              "name": "Product & Project Management",
+              "keywords": [
+                "product management",
+                "project management",
+                "product manager",
+                "scrum",
+                "agile",
+                "roadmap",
+                "user stories"
+              ],
+              "synonyms": [
+                "associate product manager intern",
+                "pm intern"
+              ],
+              "skills": [
+                "Product Management",
+                "Agile/Scrum",
+                "Wireframing",
+                "Jira",
+                "User Research",
+                "Data Analysis"
+              ]
+            },
+            {
+              "name": "Business Development & Operations",
+              "keywords": [
+                "business development",
+                "b2b sales",
+                "operations intern",
+                "strategy",
+                "management consulting",
+                "client relations"
+              ],
+              "synonyms": [
+                "bizdev intern",
+                "strategy analyst intern"
+              ],
+              "skills": [
+                "Business Development",
+                "Market Research",
+                "Client Communication",
+                "CRM",
+                "Excel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finance & Accounting",
+      "subdomains": [
+        {
+          "name": "Financial Analysis & Investment",
+          "role_families": [
+            {
+              "name": "Financial Analysis",
+              "keywords": [
+                "financial analyst",
+                "financial modeling",
+                "corporate finance",
+                "valuation",
+                "excel modeling",
+                "financial reporting"
+              ],
+              "synonyms": [
+                "finance intern",
+                "equity research intern"
+              ],
+              "skills": [
+                "Financial Modeling",
+                "Excel",
+                "Financial Analysis",
+                "Valuation",
+                "Accounting Principles"
+              ]
+            },
+            {
+              "name": "Accounting & Audit",
+              "keywords": [
+                "accounting",
+                "accountant",
+                "audit",
+                "taxation",
+                "tally",
+                "bookkeeping",
+                "balance sheet"
+              ],
+              "synonyms": [
+                "accounts intern",
+                "tax intern"
+              ],
+              "skills": [
+                "Tally",
+                "Accounting",
+                "GST/Taxation",
+                "Excel",
+                "Financial Auditing"
+              ]
+            },
+            {
+              "name": "Investment Banking & FinTech",
+              "keywords": [
+                "investment banking",
+                "fintech",
+                "risk analysis",
+                "portfolio management",
+                "credit analysis"
+              ],
+              "synonyms": [
+                "ib analyst intern",
+                "risk analyst"
+              ],
+              "skills": [
+                "Financial Analysis",
+                "Valuation",
+                "Risk Management",
+                "Excel",
+                "Python for Finance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marketing & Advertising",
+      "subdomains": [
+        {
+          "name": "Digital & Growth Marketing",
+          "role_families": [
+            {
+              "name": "Digital Marketing & SEO",
+              "keywords": [
+                "digital marketing",
+                "seo",
+                "sem",
+                "google ads",
+                "social media marketing",
+                "google analytics"
+              ],
+              "synonyms": [
+                "seo specialist intern",
+                "digital growth intern"
+              ],
+              "skills": [
+                "SEO",
+                "Google Analytics",
+                "Google Ads",
+                "Social Media Marketing",
+                "Content Strategy"
+              ]
+            },
+            {
+              "name": "Content Marketing & Copywriting",
+              "keywords": [
+                "content marketing",
+                "content writer",
+                "copywriting",
+                "blog writing",
+                "brand management",
+                "social media management"
+              ],
+              "synonyms": [
+                "copywriter intern",
+                "content strategist"
+              ],
+              "skills": [
+                "Content Writing",
+                "Copywriting",
+                "SEO Writing",
+                "Social Media Management",
+                "Editing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sales & Customer Success",
+      "subdomains": [
+        {
+          "name": "Sales Operations & Account Management",
+          "role_families": [
+            {
+              "name": "Inside Sales & Lead Generation",
+              "keywords": [
+                "sales intern",
+                "inside sales",
+                "lead generation",
+                "cold calling",
+                "b2b sales",
+                "crm"
+              ],
+              "synonyms": [
+                "sales development intern",
+                "sdr intern"
+              ],
+              "skills": [
+                "Sales Communication",
+                "Lead Generation",
+                "CRM (Salesforce/HubSpot)",
+                "Negotiation"
+              ]
+            },
+            {
+              "name": "Customer Success & Support",
+              "keywords": [
+                "customer success",
+                "account management",
+                "client support",
+                "customer service",
+                "helpdesk"
+              ],
+              "synonyms": [
+                "client onboarding intern"
+              ],
+              "skills": [
+                "Customer Service",
+                "Communication",
+                "CRM",
+                "Problem Solving",
+                "Client Onboarding"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Human Resources",
+      "subdomains": [
+        {
+          "name": "Talent Acquisition & HR Operations",
+          "role_families": [
+            {
+              "name": "Recruitment & Talent Acquisition",
+              "keywords": [
+                "hr intern",
+                "recruitment",
+                "talent acquisition",
+                "sourcing",
+                "candidate screening",
+                "interview scheduling"
+              ],
+              "synonyms": [
+                "recruiter intern",
+                "hr sourcer"
+              ],
+              "skills": [
+                "Recruitment",
+                "LinkedIn Sourcing",
+                "Candidate Screening",
+                "Interview Coordination"
+              ]
+            },
+            {
+              "name": "HR Operations & Analytics",
+              "keywords": [
+                "hr operations",
+                "payroll",
+                "employee engagement",
+                "learning & development",
+                "hr analytics"
+              ],
+              "synonyms": [
+                "people operations intern"
+              ],
+              "skills": [
+                "HR Operations",
+                "Employee Engagement",
+                "MS Excel",
+                "HRIS Systems"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legal & Compliance",
+      "subdomains": [
+        {
+          "name": "Legal Research & Corporate Compliance",
+          "role_families": [
+            {
+              "name": "Legal Research & Drafting",
+              "keywords": [
+                "legal intern",
+                "legal research",
+                "contract drafting",
+                "corporate law",
+                "ip law",
+                "intellectual property"
+              ],
+              "synonyms": [
+                "law student intern",
+                "paralegal intern"
+              ],
+              "skills": [
+                "Legal Research",
+                "Contract Drafting",
+                "Case Law Analysis",
+                "Legal Documentation"
+              ]
+            },
+            {
+              "name": "Regulatory Compliance & Policy",
+              "keywords": [
+                "compliance",
+                "regulatory affairs",
+                "policy research",
+                "contract management",
+                "gdpr"
+              ],
+              "synonyms": [
+                "compliance analyst intern"
+              ],
+              "skills": [
+                "Regulatory Compliance",
+                "Policy Analysis",
+                "Risk Assessment",
+                "Documentation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Creative & Design",
+      "subdomains": [
+        {
+          "name": "UI/UX & Visual Design",
+          "role_families": [
+            {
+              "name": "UI/UX & Product Design",
+              "keywords": [
+                "ui/ux",
+                "product design",
+                "figma",
+                "wireframing",
+                "user research",
+                "prototyping",
+                "interaction design"
+              ],
+              "synonyms": [
+                "ux designer intern",
+                "ui designer intern"
+              ],
+              "skills": [
+                "Figma",
+                "UI/UX Design",
+                "Wireframing",
+                "Prototyping",
+                "User Research",
+                "Design Systems"
+              ]
+            },
+            {
+              "name": "Graphic Design & Motion",
+              "keywords": [
+                "graphic design",
+                "photoshop",
+                "illustrator",
+                "indesign",
+                "motion graphics",
+                "animation",
+                "3d design"
+              ],
+              "synonyms": [
+                "visual designer intern",
+                "graphic designer"
+              ],
+              "skills": [
+                "Adobe Photoshop",
+                "Adobe Illustrator",
+                "Graphic Design",
+                "Motion Graphics",
+                "Typography"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Media, Content & Communication",
+      "subdomains": [
+        {
+          "name": "Journalism, PR & Media Production",
+          "role_families": [
+            {
+              "name": "Content & Video Production",
+              "keywords": [
+                "video editing",
+                "video production",
+                "premiere pro",
+                "after effects",
+                "journalism",
+                "public relations",
+                "media"
+              ],
+              "synonyms": [
+                "video editor intern",
+                "pr intern"
+              ],
+              "skills": [
+                "Adobe Premiere Pro",
+                "After Effects",
+                "Video Editing",
+                "Content Creation",
+                "PR & Media Relations"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "subdomains": [
+        {
+          "name": "Teaching & EdTech",
+          "role_families": [
+            {
+              "name": "Instructional Design & Curriculum",
+              "keywords": [
+                "edtech",
+                "curriculum development",
+                "instructional design",
+                "teaching intern",
+                "academic research"
+              ],
+              "synonyms": [
+                "education specialist intern"
+              ],
+              "skills": [
+                "Instructional Design",
+                "Content Development",
+                "EdTech Tools",
+                "Pedagogy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agriculture & AgriTech",
+      "subdomains": [
+        {
+          "name": "Precision Agriculture & Agronomy",
+          "role_families": [
+            {
+              "name": "AgriTech & Agricultural Science",
+              "keywords": [
+                "agriculture",
+                "agritech",
+                "agronomy",
+                "horticulture",
+                "farm management",
+                "precision agriculture"
+              ],
+              "synonyms": [
+                "agricultural engineer intern"
+              ],
+              "skills": [
+                "Agronomy",
+                "Soil Testing",
+                "AgriTech Tools",
+                "Farm Operations",
+                "Crop Science"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Environment & Sustainability",
+      "subdomains": [
+        {
+          "name": "Environmental Science & ESG",
+          "role_families": [
+            {
+              "name": "Sustainability & Climate Tech",
+              "keywords": [
+                "environmental science",
+                "environmental engineering",
+                "sustainability",
+                "esg",
+                "climate research",
+                "waste management"
+              ],
+              "synonyms": [
+                "sustainability analyst intern"
+              ],
+              "skills": [
+                "Environmental Impact Assessment",
+                "ESG Analysis",
+                "Sustainability Metrics",
+                "Waste Management"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automotive & Aerospace",
+      "subdomains": [
+        {
+          "name": "EV, Autonomous & Aerospace Engineering",
+          "role_families": [
+            {
+              "name": "EV & Automotive Engineering",
+              "keywords": [
+                "automotive engineering",
+                "ev technology",
+                "electric vehicles",
+                "battery tech",
+                "autonomous vehicles"
+              ],
+              "synonyms": [
+                "ev powertrain intern"
+              ],
+              "skills": [
+                "Battery Management Systems",
+                "MATLAB/Simulink",
+                "EV Technology",
+                "CAD Design"
+              ]
+            },
+            {
+              "name": "Aerospace & Aviation Tech",
+              "keywords": [
+                "aerospace engineering",
+                "aviation intern",
+                "drone technology",
+                "uav",
+                "aerodynamics",
+                "propulsion"
+              ],
+              "synonyms": [
+                "uav engineer intern"
+              ],
+              "skills": [
+                "Aerodynamics",
+                "SolidWorks",
+                "MATLAB",
+                "Flight Systems",
+                "Avionics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Robotics & Autonomous Systems",
+      "subdomains": [
+        {
+          "name": "Robotics & Mechatronics",
+          "role_families": [
+            {
+              "name": "Robotics Software & Automation",
+              "keywords": [
+                "robotics",
+                "ros",
+                "robot operating system",
+                "autonomous systems",
+                "mechatronics",
+                "computer vision robotics"
+              ],
+              "synonyms": [
+                "robotics engineer intern"
+              ],
+              "skills": [
+                "ROS (Robot Operating System)",
+                "Python/C++",
+                "Microcontrollers",
+                "Kinematics",
+                "Sensors"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Supply Chain & Logistics",
+      "subdomains": [
+        {
+          "name": "Logistics & Warehouse Operations",
+          "role_families": [
+            {
+              "name": "Supply Chain & Procurement",
+              "keywords": [
+                "supply chain",
+                "logistics",
+                "procurement",
+                "inventory management",
+                "warehouse operations",
+                "supply planning"
+              ],
+              "synonyms": [
+                "logistics analyst intern"
+              ],
+              "skills": [
+                "Supply Chain Management",
+                "Inventory Optimization",
+                "Excel",
+                "ERP (SAP/Oracle)",
+                "Logistics Planning"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Retail & E-Commerce",
+      "subdomains": [
+        {
+          "name": "E-Commerce & Category Management",
+          "role_families": [
+            {
+              "name": "E-Commerce Operations",
+              "keywords": [
+                "e-commerce",
+                "retail operations",
+                "merchandising",
+                "category management",
+                "marketplace operations"
+              ],
+              "synonyms": [
+                "e-com analyst intern"
+              ],
+              "skills": [
+                "E-Commerce Management",
+                "Catalog Management",
+                "Data Analysis",
+                "Excel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hospitality & Travel",
+      "subdomains": [
+        {
+          "name": "Hotel & Event Management",
+          "role_families": [
+            {
+              "name": "Hospitality & Events",
+              "keywords": [
+                "hospitality",
+                "hotel management",
+                "event management",
+                "travel",
+                "tourism",
+                "food & beverage"
+              ],
+              "synonyms": [
+                "event coordinator intern"
+              ],
+              "skills": [
+                "Event Planning",
+                "Customer Relations",
+                "Hotel Operations",
+                "Hospitality Management"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Social Impact & NGO",
+      "subdomains": [
+        {
+          "name": "Community Development & Public Policy",
+          "role_families": [
+            {
+              "name": "Social Research & NGO Operations",
+              "keywords": [
+                "ngo",
+                "social work",
+                "community development",
+                "public policy",
+                "fundraising",
+                "social research"
+              ],
+              "synonyms": [
+                "public policy intern"
+              ],
+              "skills": [
+                "Community Outreach",
+                "Policy Research",
+                "Grant Writing",
+                "Social Research"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Research & Science",
+      "subdomains": [
+        {
+          "name": "Pure Sciences & Computational Research",
+          "role_families": [
+            {
+              "name": "Scientific Computing & Research",
+              "keywords": [
+                "physics research",
+                "chemistry research",
+                "mathematics research",
+                "statistics",
+                "scientific computing"
+              ],
+              "synonyms": [
+                "research assistant intern"
+              ],
+              "skills": [
+                "Data Analysis",
+                "MATLAB",
+                "Python",
+                "Statistical Modeling",
+                "Laboratory Research"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telecommunications",
+      "subdomains": [
+        {
+          "name": "Network Engineering & 5G",
+          "role_families": [
+            {
+              "name": "Telecom & Network Engineering",
+              "keywords": [
+                "telecommunications",
+                "telecom",
+                "5g",
+                "rf engineering",
+                "network engineering",
+                "wireless networks"
+              ],
+              "synonyms": [
+                "rf intern",
+                "network engineer intern"
+              ],
+              "skills": [
+                "Network Architecture",
+                "Wireless Protocols",
+                "5G Systems",
+                "RF Engineering"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Semiconductor & VLSI",
+      "subdomains": [
+        {
+          "name": "Micro-Electronics & Chip Verification",
+          "role_families": [
+            {
+              "name": "Semiconductor & Chip Design",
+              "keywords": [
+                "semiconductor",
+                "microelectronics",
+                "physical design",
+                "verification",
+                "chip fabrication"
+              ],
+              "synonyms": [
+                "silicon design intern"
+              ],
+              "skills": [
+                "Verilog",
+                "SystemVerilog",
+                "VLSI",
+                "Semiconductor Physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fashion & Textiles",
+      "subdomains": [
+        {
+          "name": "Apparel & Fashion Design",
+          "role_families": [
+            {
+              "name": "Fashion Design & Merchandising",
+              "keywords": [
+                "fashion design",
+                "textile engineering",
+                "apparel",
+                "fashion merchandising",
+                "garment design"
+              ],
+              "synonyms": [
+                "apparel designer intern"
+              ],
+              "skills": [
+                "Fashion Illustration",
+                "Textile Design",
+                "Garment Construction",
+                "Adobe Illustrator"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Food Technology",
+      "subdomains": [
+        {
+          "name": "Food Science & Quality Control",
+          "role_families": [
+            {
+              "name": "Food Safety & Product Development",
+              "keywords": [
+                "food technology",
+                "food science",
+                "food processing",
+                "food safety",
+                "haccp",
+                "quality control food"
+              ],
+              "synonyms": [
+                "food scientist intern"
+              ],
+              "skills": [
+                "Food Safety (HACCP)",
+                "Food Processing",
+                "Quality Assurance",
+                "Nutritional Analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Energy & Renewables",
+      "subdomains": [
+        {
+          "name": "Solar, Wind & Storage Tech",
+          "role_families": [
+            {
+              "name": "Renewable Energy Systems",
+              "keywords": [
+                "renewable energy",
+                "solar energy",
+                "wind energy",
+                "energy storage",
+                "battery technology",
+                "energy management"
+              ],
+              "synonyms": [
+                "solar engineer intern"
+              ],
+              "skills": [
+                "Solar PV System Design",
+                "Energy Modeling",
+                "MATLAB",
+                "Power Systems"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Public Sector & Government",
+      "subdomains": [
+        {
+          "name": "Public Policy & Governance",
+          "role_families": [
+            {
+              "name": "Public Administration & Policy Research",
+              "keywords": [
+                "public policy",
+                "public administration",
+                "government research",
+                "urban development",
+                "public finance"
+              ],
+              "synonyms": [
+                "governance intern"
+              ],
+              "skills": [
+                "Public Policy Analysis",
+                "Data Collection",
+                "Report Writing",
+                "Policy Evaluation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other / Emerging",
+      "subdomains": [
+        {
+          "name": "Emerging Technologies & Deep Tech",
+          "role_families": [
+            {
+              "name": "Quantum & Frontier Tech",
+              "keywords": [
+                "quantum computing",
+                "synthetic biology",
+                "climate tech",
+                "deep tech",
+                "edge computing",
+                "digital twins",
+                "web3",
+                "metaverse",
+                "computational biology",
+                "advanced materials"
+              ],
+              "synonyms": [
+                "frontier tech intern",
+                "emerging technology researcher"
+              ],
+              "skills": [
+                "Quantum Algorithms",
+                "Frontier Tech Research",
+                "Deep Tech Analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+[
+  {
+    "_id": "6ac3ce2418f60ead615b13e7",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac3ce2418f60ead615b13e7",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac3ce2418f60ead615b13e7",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": false,
+    "first_seen_at": "2026-10-05T16:19:48.074611",
+    "last_seen_at": "2026-10-05T16:19:48.074611",
+    "last_updated_at": "2026-10-06T09:03:47.900308",
+    "created_at": "2026-10-05T16:19:48.074611",
+    "updated_at": "2026-10-06T09:03:47.900308",
+    "preferred_skills": [],
+    "skill_analysis_metrics": {
+      "total_candidates": 4,
+      "accepted_required": 4,
+      "accepted_preferred": 0,
+      "rejected": 0
+    }
+  },
+  {
+    "_id": "6ac48c4980c310517c2ae8c6",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac48c4980c310517c2ae8c6",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac48c4980c310517c2ae8c6",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": false,
+    "first_seen_at": "2026-10-06T05:51:05.207430",
+    "last_seen_at": "2026-10-06T05:51:05.207430",
+    "last_updated_at": "2026-10-06T09:03:47.901909",
+    "created_at": "2026-10-06T05:51:05.207430",
+    "updated_at": "2026-10-06T09:03:47.901909",
+    "preferred_skills": [],
+    "skill_analysis_metrics": {
+      "total_candidates": 4,
+      "accepted_required": 4,
+      "accepted_preferred": 0,
+      "rejected": 0
+    }
+  },
+  {
+    "_id": "6ac49ac2ea151e6f7eee9bd4",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac49ac2ea151e6f7eee9bd4",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac49ac2ea151e6f7eee9bd4",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-06T06:52:50.386049",
+    "last_seen_at": "2026-10-06T06:52:50.386049",
+    "last_updated_at": "2026-10-06T09:03:48.447147",
+    "created_at": "2026-10-06T06:52:50.386049",
+    "updated_at": "2026-10-06T09:03:48.447147",
+    "preferred_skills": [],
+    "skill_analysis_metrics": {
+      "total_candidates": 0,
+      "accepted_required": 0,
+      "rejected": 0
+    },
+    "company_technologies": [],
+    "eligibility_requirements": [],
+    "last_reprocessed_at": "2026-10-07T04:41:30.258380+00:00",
+    "role_context": {
+      "industry": "Operations & General Management",
+      "functional_area": "Cloud Computing",
+      "role_family": "Operations & Support"
+    },
+    "skill_categories": {
+      "basic_computer_digital": [],
+      "technical": [],
+      "operational": [],
+      "domain_specific": [],
+      "soft_skills": []
+    },
+    "skill_extraction_details": [],
+    "training_provided": [],
+    "classification_confidence": 0.95,
+    "primary_domain": "Computer Science & IT",
+    "role": "DevOps & SRE",
+    "role_family": "DevOps & SRE",
+    "secondary_domains": [],
+    "subdomain": "Cloud & DevOps",
+    "taxonomy_version": "1.0",
+    "title_quality": "ROLE_SPECIFIC"
+  },
+  {
+    "_id": "6ac4b9adbd6bf9aab32730e5",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac4b9adbd6bf9aab32730e5",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac4b9adbd6bf9aab32730e5",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-06T09:04:45.766624",
+    "last_seen_at": "2026-10-06T09:04:45.766624",
+    "last_updated_at": "2026-10-06T09:04:45.766624",
+    "created_at": "2026-10-06T09:04:45.766624",
+    "updated_at": "2026-10-06T09:04:45.766624",
+    "company_technologies": [],
+    "eligibility_requirements": [],
+    "last_reprocessed_at": "2026-10-07T04:41:31.402479+00:00",
+    "preferred_skills": [],
+    "role_context": {
+      "industry": "Operations & General Management",
+      "functional_area": "Cloud Computing",
+      "role_family": "Operations & Support"
+    },
+    "skill_analysis_metrics": {
+      "total_candidates": 0,
+      "accepted_required": 0,
+      "rejected": 0
+    },
+    "skill_categories": {
+      "basic_computer_digital": [],
+      "technical": [],
+      "operational": [],
+      "domain_specific": [],
+      "soft_skills": []
+    },
+    "skill_extraction_details": [],
+    "training_provided": [],
+    "classification_confidence": 0.95,
+    "primary_domain": "Computer Science & IT",
+    "role": "DevOps & SRE",
+    "role_family": "DevOps & SRE",
+    "secondary_domains": [],
+    "subdomain": "Cloud & DevOps",
+    "taxonomy_version": "1.0",
+    "title_quality": "ROLE_SPECIFIC"
+  },
+  {
+    "_id": "6ac4c2f627d9de3dba61355a",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac4c2f627d9de3dba61355a",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac4c2f627d9de3dba61355a",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-06T09:44:22.440768",
+    "last_seen_at": "2026-10-06T09:44:22.440768",
+    "last_updated_at": "2026-10-06T09:44:22.440768",
+    "created_at": "2026-10-06T09:44:22.440768",
+    "updated_at": "2026-10-06T09:44:22.440768",
+    "company_technologies": [],
+    "eligibility_requirements": [],
+    "last_reprocessed_at": "2026-10-07T04:41:42.288716+00:00",
+    "preferred_skills": [],
+    "role_context": {
+      "industry": "Operations & General Management",
+      "functional_area": "Cloud Computing",
+      "role_family": "Operations & Support"
+    },
+    "skill_analysis_metrics": {
+      "total_candidates": 0,
+      "accepted_required": 0,
+      "rejected": 0
+    },
+    "skill_categories": {
+      "basic_computer_digital": [],
+      "technical": [],
+      "operational": [],
+      "domain_specific": [],
+      "soft_skills": []
+    },
+    "skill_extraction_details": [],
+    "training_provided": [],
+    "classification_confidence": 0.95,
+    "primary_domain": "Computer Science & IT",
+    "role": "DevOps & SRE",
+    "role_family": "DevOps & SRE",
+    "secondary_domains": [],
+    "subdomain": "Cloud & DevOps",
+    "taxonomy_version": "1.0",
+    "title_quality": "ROLE_SPECIFIC"
+  },
+  {
+    "_id": "6ac5ce579e808c46e21c181e",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ac5ce579e808c46e21c181e",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ac5ce579e808c46e21c181e",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-07T04:45:11.238087",
+    "last_seen_at": "2026-10-07T04:45:11.238087",
+    "last_updated_at": "2026-10-07T04:45:11.238087",
+    "created_at": "2026-10-07T04:45:11.238087",
+    "updated_at": "2026-10-07T04:45:11.238087",
+    "classification_confidence": 0.95,
+    "primary_domain": "Computer Science & IT",
+    "role": "DevOps & SRE",
+    "role_family": "DevOps & SRE",
+    "secondary_domains": [],
+    "subdomain": "Cloud & DevOps",
+    "taxonomy_version": "1.0",
+    "title_quality": "ROLE_SPECIFIC"
+  },
+  {
+    "_id": "6acc657c6d316e1ef944574b",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6acc657c6d316e1ef944574b",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6acc657c6d316e1ef944574b",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-12T04:43:40.502039",
+    "last_seen_at": "2026-10-12T04:43:40.502039",
+    "last_updated_at": "2026-10-12T04:43:40.502039",
+    "created_at": "2026-10-12T04:43:40.502039",
+    "updated_at": "2026-10-12T04:43:40.502039"
+  },
+  {
+    "_id": "6ace56d70c9a29386cd4490f",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ace56d70c9a29386cd4490f",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ace56d70c9a29386cd4490f",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-13T16:05:43.123376",
+    "last_seen_at": "2026-10-13T16:05:43.123376",
+    "last_updated_at": "2026-10-13T16:05:43.123376",
+    "created_at": "2026-10-13T16:05:43.123376",
+    "updated_at": "2026-10-13T16:05:43.123376"
+  },
+  {
+    "_id": "6ace5a3ed56472017cec01a2",
+    "title": "DevOps Engineer Intern",
+    "company": "Cloud Operations Inc",
+    "location": "Bengaluru",
+    "internship_type": "Hybrid",
+    "domain": "Cloud Computing",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "education": "B.Tech",
+    "duration": "6 months",
+    "description": "Cloud infrastructure automation internship.",
+    "application_url": "",
+    "deadline": null,
+    "source_type": "manual",
+    "source": {
+      "name": "ADMIN_MANUAL",
+      "source_id": "6ace5a3ed56472017cec01a2",
+      "source_url": ""
+    },
+    "sources": [
+      {
+        "name": "ADMIN_MANUAL",
+        "source_id": "6ace5a3ed56472017cec01a2",
+        "source_url": ""
+      }
+    ],
+    "internship_confidence": 1.0,
+    "is_active": true,
+    "first_seen_at": "2026-10-13T16:20:14.773846",
+    "last_seen_at": "2026-10-13T16:20:14.773846",
+    "last_updated_at": "2026-10-13T16:20:14.773846",
+    "created_at": "2026-10-13T16:20:14.773846",
+    "updated_at": "2026-10-13T16:20:14.773846"
+  }
+]

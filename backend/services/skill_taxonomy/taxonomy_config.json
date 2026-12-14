@@ -1,0 +1,3293 @@
+{
+  "categories": {
+    "technical_project_addressable": {
+      "display_name": "Technical Skills",
+      "project_eligible": true,
+      "learning_source_allowed": true,
+      "recommended_skill": true,
+      "description": "Technical frameworks, languages, tools, and technical competencies that can be demonstrated through practical portfolio projects."
+    },
+    "domain_project_addressable": {
+      "display_name": "Domain Skills",
+      "project_eligible": true,
+      "learning_source_allowed": true,
+      "recommended_skill": true,
+      "description": "Domain-specific analytical and engineering competencies that can be demonstrated through targeted practical projects."
+    },
+    "operational_workplace": {
+      "display_name": "Operational & Workplace Skills",
+      "project_eligible": false,
+      "learning_source_allowed": true,
+      "recommended_skill": true,
+      "description": "Workplace procedures, software tools, and operational skills that require competency but do not produce software projects."
+    },
+    "soft_skill": {
+      "display_name": "Soft Skills",
+      "project_eligible": false,
+      "learning_source_allowed": false,
+      "recommended_skill": true,
+      "description": "Interpersonal and behavioral traits. Recommended for candidate awareness but do not attach learning links or software projects."
+    },
+    "eligibility_non_skill": {
+      "display_name": "Eligibility & Non-Skill Requisites",
+      "project_eligible": false,
+      "learning_source_allowed": false,
+      "recommended_skill": false,
+      "description": "Degree, graduation year, location, and administrative requisites."
+    }
+  },
+  "skills": {
+    "Python": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "python",
+        "python3",
+        "python 3",
+        "py",
+        "python for finance",
+        "python/c++"
+      ]
+    },
+    "Java": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "java",
+        "java8",
+        "java 8",
+        "java 11",
+        "java 17",
+        "core java"
+      ]
+    },
+    "C++": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "c++",
+        "cpp",
+        "c/c++"
+      ]
+    },
+    "C": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "c language",
+        "c programming"
+      ]
+    },
+    "C#": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "c#",
+        "c-sharp",
+        "c sharp",
+        "csharp"
+      ]
+    },
+    "JavaScript": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "javascript",
+        "js",
+        "ecmascript"
+      ]
+    },
+    "TypeScript": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "typescript",
+        "ts"
+      ]
+    },
+    "React": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "react",
+        "react.js",
+        "react js",
+        "reactjs"
+      ]
+    },
+    "Angular": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "angular",
+        "angular.js",
+        "angularjs",
+        "angular 2+"
+      ]
+    },
+    "Vue.js": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "vue",
+        "vue.js",
+        "vuejs",
+        "vue js"
+      ]
+    },
+    "Next.js": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "next.js",
+        "nextjs",
+        "next js"
+      ]
+    },
+    "Node.js": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "node",
+        "node.js",
+        "nodejs",
+        "node js"
+      ]
+    },
+    "Express.js": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "express",
+        "express.js",
+        "expressjs",
+        "express js"
+      ]
+    },
+    "FastAPI": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "fastapi",
+        "fast api"
+      ]
+    },
+    "Django": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "django",
+        "django framework"
+      ]
+    },
+    "Flask": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "flask",
+        "flask framework"
+      ]
+    },
+    "Spring Boot": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "spring boot",
+        "springboot",
+        "spring",
+        "spring framework"
+      ]
+    },
+    ".NET": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        ".net",
+        "asp.net",
+        "dotnet",
+        "asp.net core",
+        ".net core"
+      ]
+    },
+    "PHP": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "php",
+        "laravel",
+        "codeigniter"
+      ]
+    },
+    "Ruby": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ruby",
+        "ruby on rails",
+        "rails"
+      ]
+    },
+    "Go": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "go",
+        "golang"
+      ]
+    },
+    "Rust": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "rust",
+        "rustlang"
+      ]
+    },
+    "Kotlin": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "kotlin"
+      ]
+    },
+    "Swift": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "swift"
+      ]
+    },
+    "Flutter": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "flutter"
+      ]
+    },
+    "Dart": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "dart"
+      ]
+    },
+    "React Native": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "react native",
+        "react-native"
+      ]
+    },
+    "Android Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "android",
+        "android dev",
+        "android development",
+        "android studio"
+      ]
+    },
+    "iOS Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ios",
+        "ios dev",
+        "ios development",
+        "xcode"
+      ]
+    },
+    "Mobile Application Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "mobile application development",
+        "mobile development",
+        "mobile app development",
+        "app development",
+        "mobile app"
+      ]
+    },
+    "Cross-Platform Mobile Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cross-platform mobile development",
+        "cross platform mobile development",
+        "cross platform mobile"
+      ]
+    },
+    "SQL": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "sql",
+        "relational database",
+        "relational databases"
+      ]
+    },
+    "MySQL": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "mysql"
+      ]
+    },
+    "PostgreSQL": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "postgresql",
+        "postgres",
+        "postgres sql"
+      ]
+    },
+    "MongoDB": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "mongodb",
+        "mongo db",
+        "mongo"
+      ]
+    },
+    "Redis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "redis"
+      ]
+    },
+    "Firebase": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "firebase",
+        "firestore"
+      ]
+    },
+    "Database Management": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "database management",
+        "dbms",
+        "database administration",
+        "rdbms"
+      ]
+    },
+    "Database Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "database design",
+        "database modeling",
+        "schema design",
+        "data modeling"
+      ]
+    },
+    "Data Cleaning": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "data cleaning",
+        "data preprocessing",
+        "data wrangling",
+        "data cleansing"
+      ]
+    },
+    "ETL": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "etl",
+        "extract transform load",
+        "data pipeline",
+        "data pipelines",
+        "data ingestion"
+      ]
+    },
+    "Data Processing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "data processing",
+        "batch processing",
+        "stream processing"
+      ]
+    },
+    "TensorFlow": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "tensorflow",
+        "tf"
+      ]
+    },
+    "PyTorch": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "pytorch",
+        "torch"
+      ]
+    },
+    "Keras": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "keras"
+      ]
+    },
+    "Scikit-learn": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "scikit-learn",
+        "sklearn",
+        "scikit learn"
+      ]
+    },
+    "Pandas": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "pandas"
+      ]
+    },
+    "NumPy": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "numpy"
+      ]
+    },
+    "Neural Networks": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "neural networks",
+        "neural network",
+        "artificial neural networks",
+        "ann",
+        "cnn",
+        "rnn"
+      ]
+    },
+    "Machine Learning": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "machine learning",
+        "ml",
+        "machine-learning"
+      ]
+    },
+    "Deep Learning": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "deep learning",
+        "dl",
+        "deep-learning"
+      ]
+    },
+    "Natural Language Processing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "natural language processing",
+        "nlp"
+      ]
+    },
+    "Computer Vision": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "computer vision",
+        "cv",
+        "opencv"
+      ]
+    },
+    "Feature Engineering": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "feature engineering",
+        "feature selection",
+        "feature extraction"
+      ]
+    },
+    "Model Evaluation": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "model evaluation",
+        "model validation",
+        "cross validation",
+        "model tuning",
+        "hyperparameter tuning"
+      ]
+    },
+    "Data Science": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "data science",
+        "datascience"
+      ]
+    },
+    "Data Analytics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "data analytics",
+        "data analysis",
+        "data analyst",
+        "healthcare data analysis"
+      ]
+    },
+    "Power BI": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "power bi",
+        "powerbi",
+        "microsoft power bi"
+      ]
+    },
+    "Tableau": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "tableau"
+      ]
+    },
+    "AWS": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "aws",
+        "amazon web services"
+      ]
+    },
+    "Azure": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "azure",
+        "microsoft azure"
+      ]
+    },
+    "Google Cloud": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "gcp",
+        "google cloud",
+        "google cloud platform"
+      ]
+    },
+    "Docker": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "docker",
+        "docker container"
+      ]
+    },
+    "Kubernetes": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ]
+    },
+    "Git": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "git",
+        "github",
+        "gitlab",
+        "version control"
+      ]
+    },
+    "CI/CD": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ci/cd",
+        "continuous integration",
+        "continuous deployment",
+        "ci cd",
+        "cicd",
+        "continuous delivery"
+      ]
+    },
+    "Linux": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "linux",
+        "unix",
+        "ubuntu",
+        "bash",
+        "shell scripting"
+      ]
+    },
+    "Deployment": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "deployment",
+        "application deployment",
+        "production deployment"
+      ]
+    },
+    "Cloud Computing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cloud computing",
+        "cloud infrastructure",
+        "cloud fundamentals",
+        "cloud basics"
+      ]
+    },
+    "DevOps": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "devops"
+      ]
+    },
+    "REST API": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "rest api",
+        "restful api",
+        "restful apis",
+        "rest apis",
+        "restful"
+      ]
+    },
+    "GraphQL": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "graphql"
+      ]
+    },
+    "HTML": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "html",
+        "html5"
+      ]
+    },
+    "CSS": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "css",
+        "css3",
+        "tailwind css"
+      ]
+    },
+    "Responsive Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "responsive design",
+        "responsive web design",
+        "mobile responsive"
+      ]
+    },
+    "Frontend Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "frontend development",
+        "front-end development",
+        "frontend",
+        "front-end",
+        "client-side development"
+      ]
+    },
+    "Backend Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "backend development",
+        "back-end development",
+        "backend",
+        "back-end",
+        "server-side development"
+      ]
+    },
+    "Full Stack Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "full stack development",
+        "fullstack development",
+        "full stack",
+        "fullstack",
+        "full-stack development"
+      ]
+    },
+    "Cybersecurity": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cybersecurity",
+        "cyber security",
+        "network security",
+        "information security"
+      ]
+    },
+    "Unit Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "unit testing",
+        "unit test",
+        "unit tests",
+        "pytest",
+        "junit"
+      ]
+    },
+    "Integration Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "integration testing",
+        "integration test",
+        "e2e testing",
+        "end to end testing"
+      ]
+    },
+    "Debugging": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "debugging",
+        "troubleshooting",
+        "debug",
+        "software debugging"
+      ]
+    },
+    "API Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "api testing",
+        "postman",
+        "rest api testing"
+      ]
+    },
+    "Software Development": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "software development",
+        "software engineering",
+        "swe",
+        "software dev"
+      ]
+    },
+    "Object-Oriented Programming": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "object-oriented programming",
+        "oop",
+        "object oriented programming",
+        "oops"
+      ]
+    },
+    "Data Structures": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "data structures",
+        "dsa",
+        "data structures and algorithms"
+      ]
+    },
+    "Algorithms": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "algorithms",
+        "algorithmic problem solving",
+        "quantum algorithms"
+      ]
+    },
+    "Financial Modeling": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "financial modeling",
+        "financial modelling"
+      ]
+    },
+    "Financial Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "financial analysis",
+        "finance analysis",
+        "financial reporting",
+        "balance sheet analysis"
+      ]
+    },
+    "Business Analytics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "business analytics",
+        "business intelligence",
+        "bi"
+      ]
+    },
+    "Healthcare Analytics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "healthcare analytics",
+        "health analytics"
+      ]
+    },
+    "Supply Chain Analytics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "supply chain analytics",
+        "logistics analytics"
+      ]
+    },
+    "Marketing Analytics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "marketing analytics",
+        "digital marketing analytics"
+      ]
+    },
+    "GIS": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "gis",
+        "geographic information system"
+      ]
+    },
+    "CAD": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "cad",
+        "autocad",
+        "solidworks",
+        "3d cad",
+        "2d cad",
+        "cad drafting",
+        "3d modeling",
+        "cad modeling",
+        "cad design"
+      ]
+    },
+    "Embedded Systems": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "embedded systems",
+        "embedded C",
+        "microcontrollers",
+        "embedded c",
+        "arduino",
+        "raspberry pi",
+        "rtos"
+      ]
+    },
+    "Robotics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "robotics",
+        "ros",
+        "ros (robot operating system)"
+      ]
+    },
+    "Industrial Automation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "industrial automation",
+        "plc",
+        "scada",
+        "plc programming"
+      ]
+    },
+    "Network Administration": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "network administration",
+        "sysadmin",
+        "system administration"
+      ]
+    },
+    "Data Visualization": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "data visualization",
+        "data viz"
+      ]
+    },
+    "Microsoft Excel": {
+      "category": "operational_workplace",
+      "aliases": [
+        "microsoft excel",
+        "ms excel",
+        "excel",
+        "advanced excel",
+        "excel basic",
+        "microsoft office excel"
+      ]
+    },
+    "Microsoft Office": {
+      "category": "operational_workplace",
+      "aliases": [
+        "microsoft office",
+        "ms office",
+        "office 365",
+        "ms word",
+        "powerpoint"
+      ]
+    },
+    "Basic MS Office": {
+      "category": "operational_workplace",
+      "aliases": [
+        "basic ms office",
+        "basic office",
+        "ms office basics"
+      ]
+    },
+    "Data Entry & Documentation": {
+      "category": "operational_workplace",
+      "aliases": [
+        "data entry & documentation",
+        "data entry and documentation",
+        "documentation & data entry"
+      ]
+    },
+    "Data Entry": {
+      "category": "operational_workplace",
+      "aliases": [
+        "data entry",
+        "data entry operator"
+      ]
+    },
+    "Documentation": {
+      "category": "operational_workplace",
+      "aliases": [
+        "documentation",
+        "technical writing basic",
+        "process documentation",
+        "medical documentation",
+        "regulatory documentation",
+        "legal documentation"
+      ]
+    },
+    "Reporting": {
+      "category": "operational_workplace",
+      "aliases": [
+        "reporting",
+        "business reporting",
+        "report generation",
+        "status reporting"
+      ]
+    },
+    "Process Management": {
+      "category": "operational_workplace",
+      "aliases": [
+        "process management",
+        "workflow management",
+        "process improvement"
+      ]
+    },
+    "System Monitoring": {
+      "category": "operational_workplace",
+      "aliases": [
+        "system monitoring",
+        "dashboard monitoring",
+        "server monitoring"
+      ]
+    },
+    "Basic Computer Skills": {
+      "category": "operational_workplace",
+      "aliases": [
+        "basic computer skills",
+        "computer basics",
+        "basic computer proficiency"
+      ]
+    },
+    "Basic Troubleshooting": {
+      "category": "operational_workplace",
+      "aliases": [
+        "basic troubleshooting",
+        "helpdesk support",
+        "it support basic"
+      ]
+    },
+    "Customer Handling": {
+      "category": "operational_workplace",
+      "aliases": [
+        "customer handling",
+        "customer support",
+        "customer service",
+        "helpdesk",
+        "client support",
+        "telecaller",
+        "calling"
+      ]
+    },
+    "Process Compliance": {
+      "category": "operational_workplace",
+      "aliases": [
+        "process compliance",
+        "quality compliance",
+        "sop compliance"
+      ]
+    },
+    "Workplace Safety": {
+      "category": "operational_workplace",
+      "aliases": [
+        "workplace safety",
+        "safety compliance",
+        "hse"
+      ]
+    },
+    "Shift Operations": {
+      "category": "operational_workplace",
+      "aliases": [
+        "shift operations",
+        "shift work",
+        "night shift availability"
+      ]
+    },
+    "Communication": {
+      "category": "soft_skill",
+      "aliases": [
+        "communication",
+        "communication skills",
+        "good communication",
+        "strong communication skills",
+        "excellent communication",
+        "strong written communication",
+        "client communication",
+        "sales communication"
+      ]
+    },
+    "Verbal Communication": {
+      "category": "soft_skill",
+      "aliases": [
+        "verbal communication",
+        "spoken communication",
+        "oral communication"
+      ]
+    },
+    "Written Communication": {
+      "category": "soft_skill",
+      "aliases": [
+        "written communication",
+        "business writing"
+      ]
+    },
+    "Teamwork": {
+      "category": "soft_skill",
+      "aliases": [
+        "teamwork",
+        "team player",
+        "team collaboration"
+      ]
+    },
+    "Leadership": {
+      "category": "soft_skill",
+      "aliases": [
+        "leadership",
+        "team leadership",
+        "leadership skills"
+      ]
+    },
+    "Collaboration": {
+      "category": "soft_skill",
+      "aliases": [
+        "collaboration",
+        "cross-functional collaboration"
+      ]
+    },
+    "Time Management": {
+      "category": "soft_skill",
+      "aliases": [
+        "time management",
+        "prioritization"
+      ]
+    },
+    "Attention to Detail": {
+      "category": "soft_skill",
+      "aliases": [
+        "attention to detail",
+        "detail-oriented",
+        "detail oriented"
+      ]
+    },
+    "Adaptability": {
+      "category": "soft_skill",
+      "aliases": [
+        "adaptability",
+        "flexibility"
+      ]
+    },
+    "Discipline": {
+      "category": "soft_skill",
+      "aliases": [
+        "discipline",
+        "work discipline",
+        "work ethic"
+      ]
+    },
+    "Punctuality": {
+      "category": "soft_skill",
+      "aliases": [
+        "punctuality",
+        "timeliness"
+      ]
+    },
+    "Critical Thinking": {
+      "category": "soft_skill",
+      "aliases": [
+        "critical thinking",
+        "analytical mindset"
+      ]
+    },
+    "Problem Solving": {
+      "category": "soft_skill",
+      "aliases": [
+        "problem solving",
+        "problem-solving",
+        "problem solving skills"
+      ]
+    },
+    "Willingness to Learn": {
+      "category": "soft_skill",
+      "aliases": [
+        "willingness to learn",
+        "eagerness to learn",
+        "quick learner"
+      ]
+    },
+    "Ability to Work Under Pressure": {
+      "category": "soft_skill",
+      "aliases": [
+        "ability to work under pressure",
+        "work under pressure",
+        "stress tolerance"
+      ]
+    },
+    "B.Tech": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "b.tech",
+        "btech",
+        "b.e",
+        "be",
+        "b.e."
+      ]
+    },
+    "B.E.": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "b.e",
+        "b.e.",
+        "be",
+        "bachelor of engineering"
+      ]
+    },
+    "M.Tech": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "m.tech",
+        "mtech",
+        "m.e",
+        "me"
+      ]
+    },
+    "MCA": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "mca",
+        "master of computer applications"
+      ]
+    },
+    "BCA": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "bca",
+        "bachelor of computer applications"
+      ]
+    },
+    "MBA": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "mba",
+        "master of business administration"
+      ]
+    },
+    "Any Graduate": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "any graduate",
+        "graduation",
+        "graduate",
+        "bachelor degree",
+        "bachelor's degree"
+      ]
+    },
+    "Graduation Year": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "graduation year",
+        "passing year",
+        "batch of 2024",
+        "batch of 2025",
+        "batch of 2026"
+      ]
+    },
+    "Age Requirement": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "age requirement",
+        "minimum age"
+      ]
+    },
+    "Location Eligibility": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "location eligibility",
+        "local candidates only",
+        "relocation requirement"
+      ]
+    },
+    "Work Authorization": {
+      "category": "eligibility_non_skill",
+      "aliases": [
+        "work authorization",
+        "visa sponsorship",
+        "us citizen",
+        "indian citizen"
+      ]
+    },
+    "Internal Audit": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "internal audit",
+        "internal auditing",
+        "audit",
+        "auditing",
+        "sox",
+        "sox compliance",
+        "tod/toe",
+        "icfr"
+      ]
+    },
+    "Taxation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "taxation",
+        "direct tax",
+        "indirect tax",
+        "gst",
+        "tax compliance",
+        "income tax"
+      ]
+    },
+    "Accounting": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "accounting",
+        "bookkeeping",
+        "general accounting",
+        "financial accounting",
+        "tally"
+      ]
+    },
+    "SEO": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "seo"
+      ]
+    },
+    "Content Writing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "content writing",
+        "copywriting",
+        "blog writing",
+        "content creation",
+        "technical writing"
+      ]
+    },
+    "Social Media Marketing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "social media marketing",
+        "smm",
+        "social media management",
+        "instagram marketing",
+        "linkedin marketing"
+      ]
+    },
+    "Recruitment": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "recruitment",
+        "talent acquisition",
+        "sourcing",
+        "candidate screening",
+        "recruiting"
+      ]
+    },
+    "HR Operations": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "hr operations",
+        "hroperations"
+      ]
+    },
+    "UI/UX Design": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "ui/ux design",
+        "ui/uxdesign"
+      ]
+    },
+    "Figma": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "figma"
+      ]
+    },
+    "MATLAB": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "matlab"
+      ]
+    },
+    "ANSYS": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ansys"
+      ]
+    },
+    "VLSI": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "vlsi"
+      ]
+    },
+    "Circuit Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "circuit design",
+        "pcb design",
+        "schematic design",
+        "altium",
+        "eagle pcb"
+      ]
+    },
+    "WordPress": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "wordpress",
+        "wp development",
+        "wordpress development",
+        "cms"
+      ]
+    },
+    "Decarbonization": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "decarbonisation",
+        "decarbonization",
+        "industrial decarbonisation",
+        "energy reduction",
+        "ghg reduction",
+        "energy auditing"
+      ]
+    },
+    "Administration": {
+      "category": "operational_workplace",
+      "aliases": [
+        "administration",
+        "office administration",
+        "admin support",
+        "general services"
+      ]
+    },
+    "Redux": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "redux"
+      ]
+    },
+    "R": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "r"
+      ]
+    },
+    "Statistics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "statistics"
+      ]
+    },
+    "Hugging Face": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "hugging face",
+        "huggingface"
+      ]
+    },
+    "LangChain": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "langchain"
+      ]
+    },
+    "LLM": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "llm"
+      ]
+    },
+    "YOLO": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "yolo"
+      ]
+    },
+    "Terraform": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "terraform"
+      ]
+    },
+    "Wireshark": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "wireshark"
+      ]
+    },
+    "Penetration Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "penetration testing",
+        "penetrationtesting"
+      ]
+    },
+    "SIEM": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "siem"
+      ]
+    },
+    "Verilog": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "verilog"
+      ]
+    },
+    "SystemVerilog": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "systemverilog"
+      ]
+    },
+    "FPGA": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "fpga"
+      ]
+    },
+    "RTL Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "rtl design",
+        "rtldesign"
+      ]
+    },
+    "Digital Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "digital design",
+        "digitaldesign"
+      ]
+    },
+    "Altium Designer": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "altium designer",
+        "altiumdesigner"
+      ]
+    },
+    "KiCad": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "kicad"
+      ]
+    },
+    "PCB Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "pcb design",
+        "pcbdesign"
+      ]
+    },
+    "Circuit Analysis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "circuit analysis",
+        "circuitanalysis"
+      ]
+    },
+    "Soldering": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "soldering"
+      ]
+    },
+    "Electrical Systems": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "electrical systems",
+        "electricalsystems"
+      ]
+    },
+    "Power Electronics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "power electronics",
+        "powerelectronics"
+      ]
+    },
+    "Circuit Simulation": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "circuit simulation",
+        "circuitsimulation"
+      ]
+    },
+    "MATLAB/Simulink": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "matlab/simulink"
+      ]
+    },
+    "Control Theory": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "control theory",
+        "controltheory"
+      ]
+    },
+    "Sensors & Actuators": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "sensors & actuators",
+        "sensors&actuators"
+      ]
+    },
+    "CATIA": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "catia"
+      ]
+    },
+    "GD&T": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "gd&t"
+      ]
+    },
+    "Manufacturing Processes": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "manufacturing processes",
+        "manufacturingprocesses"
+      ]
+    },
+    "CNC Programming": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cnc programming",
+        "cncprogramming"
+      ]
+    },
+    "Quality Management": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "quality management",
+        "qualitymanagement"
+      ]
+    },
+    "CAM": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cam"
+      ]
+    },
+    "CFD": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cfd"
+      ]
+    },
+    "Thermal Analysis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "thermal analysis",
+        "thermalanalysis"
+      ]
+    },
+    "HVAC": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "hvac"
+      ]
+    },
+    "Thermodynamics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "thermodynamics"
+      ]
+    },
+    "STAAD.Pro": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "staad.pro"
+      ]
+    },
+    "ETABS": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "etabs"
+      ]
+    },
+    "Structural Analysis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "structural analysis",
+        "structuralanalysis"
+      ]
+    },
+    "Concrete Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "concrete design",
+        "concretedesign"
+      ]
+    },
+    "Site Supervision": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "site supervision",
+        "sitesupervision"
+      ]
+    },
+    "Quantity Surveying": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "quantity surveying",
+        "quantitysurveying"
+      ]
+    },
+    "Project Scheduling": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "project scheduling",
+        "projectscheduling"
+      ]
+    },
+    "Cost Estimation": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cost estimation",
+        "costestimation"
+      ]
+    },
+    "Revit": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "revit"
+      ]
+    },
+    "SketchUp": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "sketchup"
+      ]
+    },
+    "BIM": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "bim"
+      ]
+    },
+    "Architectural Drafting": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "architectural drafting",
+        "architecturaldrafting"
+      ]
+    },
+    "3D Rendering": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "3d rendering",
+        "3drendering"
+      ]
+    },
+    "Aspen Plus": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "aspen plus",
+        "aspenplus"
+      ]
+    },
+    "Process Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "process design",
+        "processdesign"
+      ]
+    },
+    "Fluid Mechanics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "fluid mechanics",
+        "fluidmechanics"
+      ]
+    },
+    "Heat & Mass Transfer": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "heat & mass transfer",
+        "heat&masstransfer"
+      ]
+    },
+    "Chemical Safety": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "chemical safety",
+        "chemicalsafety"
+      ]
+    },
+    "Materials Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "materials testing",
+        "materialstesting"
+      ]
+    },
+    "Chemical Analysis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "chemical analysis",
+        "chemicalanalysis"
+      ]
+    },
+    "Lab Operations": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "lab operations",
+        "laboperations"
+      ]
+    },
+    "Process Safety": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "process safety",
+        "processsafety"
+      ]
+    },
+    "PCR": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "pcr"
+      ]
+    },
+    "Cell Culture": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "cell culture",
+        "cellculture"
+      ]
+    },
+    "DNA/RNA Extraction": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "dna/rna extraction",
+        "dna/rnaextraction"
+      ]
+    },
+    "Microbiology": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "microbiology"
+      ]
+    },
+    "Gel Electrophoresis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "gel electrophoresis",
+        "gelelectrophoresis"
+      ]
+    },
+    "Bioinformatics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "bioinformatics"
+      ]
+    },
+    "Genomics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "genomics"
+      ]
+    },
+    "BLAST": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "blast"
+      ]
+    },
+    "Biopython": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "biopython"
+      ]
+    },
+    "EHR Systems": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "ehr systems",
+        "ehrsystems"
+      ]
+    },
+    "Data Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "data management",
+        "datamanagement"
+      ]
+    },
+    "HIPAA Compliance": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "hipaa compliance",
+        "hipaacompliance"
+      ]
+    },
+    "Clinical Research Protocols": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "clinical research protocols",
+        "clinicalresearchprotocols"
+      ]
+    },
+    "Healthcare Administration": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "healthcare administration",
+        "healthcareadministration"
+      ]
+    },
+    "Patient Coordination": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "patient coordination",
+        "patientcoordination"
+      ]
+    },
+    "HPLC": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "hplc"
+      ]
+    },
+    "GMP Compliance": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "gmp compliance",
+        "gmpcompliance"
+      ]
+    },
+    "Analytical Chemistry": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "analytical chemistry",
+        "analyticalchemistry"
+      ]
+    },
+    "Quality Control": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "quality control",
+        "qualitycontrol"
+      ]
+    },
+    "Formulation": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "formulation"
+      ]
+    },
+    "Pharmacovigilance": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "pharmacovigilance"
+      ]
+    },
+    "Clinical Trial Protocol": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "clinical trial protocol",
+        "clinicaltrialprotocol"
+      ]
+    },
+    "FDA Guidelines": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "fda guidelines",
+        "fdaguidelines"
+      ]
+    },
+    "Business Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "business analysis",
+        "businessanalysis"
+      ]
+    },
+    "Process Mapping": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "process mapping",
+        "processmapping"
+      ]
+    },
+    "Jira": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "jira"
+      ]
+    },
+    "Requirements Gathering": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "requirements gathering",
+        "requirementsgathering"
+      ]
+    },
+    "Product Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "product management",
+        "productmanagement"
+      ]
+    },
+    "Agile/Scrum": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "agile/scrum"
+      ]
+    },
+    "Wireframing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "wireframing"
+      ]
+    },
+    "User Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "user research",
+        "userresearch"
+      ]
+    },
+    "Business Development": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "business development",
+        "businessdevelopment"
+      ]
+    },
+    "Market Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "market research",
+        "marketresearch"
+      ]
+    },
+    "CRM": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "crm"
+      ]
+    },
+    "Valuation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "valuation"
+      ]
+    },
+    "Accounting Principles": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "accounting principles",
+        "accountingprinciples"
+      ]
+    },
+    "Tally": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "tally"
+      ]
+    },
+    "GST/Taxation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "gst/taxation"
+      ]
+    },
+    "Financial Auditing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "financial auditing",
+        "financialauditing"
+      ]
+    },
+    "Risk Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "risk management",
+        "riskmanagement"
+      ]
+    },
+    "Google Analytics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "google analytics",
+        "googleanalytics"
+      ]
+    },
+    "Google Ads": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "google ads",
+        "googleads"
+      ]
+    },
+    "Content Strategy": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "content strategy",
+        "contentstrategy"
+      ]
+    },
+    "Copywriting": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "copywriting"
+      ]
+    },
+    "SEO Writing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "seo writing",
+        "seowriting"
+      ]
+    },
+    "Social Media Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "social media management",
+        "socialmediamanagement"
+      ]
+    },
+    "Editing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "editing"
+      ]
+    },
+    "Lead Generation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "lead generation",
+        "leadgeneration"
+      ]
+    },
+    "CRM (Salesforce/HubSpot)": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "crm (salesforce/hubspot)",
+        "crm(salesforce/hubspot)"
+      ]
+    },
+    "Negotiation": {
+      "category": "soft_skill",
+      "aliases": [
+        "negotiation"
+      ]
+    },
+    "Client Onboarding": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "client onboarding",
+        "clientonboarding"
+      ]
+    },
+    "LinkedIn Sourcing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "linkedin sourcing",
+        "linkedinsourcing"
+      ]
+    },
+    "Candidate Screening": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "candidate screening",
+        "candidatescreening"
+      ]
+    },
+    "Interview Coordination": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "interview coordination",
+        "interviewcoordination"
+      ]
+    },
+    "Employee Engagement": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "employee engagement",
+        "employeeengagement"
+      ]
+    },
+    "HRIS Systems": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "hris systems",
+        "hrissystems"
+      ]
+    },
+    "Legal Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "legal research",
+        "legalresearch"
+      ]
+    },
+    "Contract Drafting": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "contract drafting",
+        "contractdrafting"
+      ]
+    },
+    "Case Law Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "case law analysis",
+        "caselawanalysis"
+      ]
+    },
+    "Regulatory Compliance": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "regulatory compliance",
+        "regulatorycompliance"
+      ]
+    },
+    "Policy Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "policy analysis",
+        "policyanalysis"
+      ]
+    },
+    "Risk Assessment": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "risk assessment",
+        "riskassessment"
+      ]
+    },
+    "Prototyping": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "prototyping"
+      ]
+    },
+    "Design Systems": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "design systems",
+        "designsystems"
+      ]
+    },
+    "Adobe Photoshop": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "adobe photoshop",
+        "adobephotoshop"
+      ]
+    },
+    "Adobe Illustrator": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "adobe illustrator",
+        "adobeillustrator"
+      ]
+    },
+    "Graphic Design": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "graphic design",
+        "graphicdesign"
+      ]
+    },
+    "Motion Graphics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "motion graphics",
+        "motiongraphics"
+      ]
+    },
+    "Typography": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "typography"
+      ]
+    },
+    "Adobe Premiere Pro": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "adobe premiere pro",
+        "adobepremierepro"
+      ]
+    },
+    "After Effects": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "after effects",
+        "aftereffects"
+      ]
+    },
+    "Video Editing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "video editing",
+        "videoediting"
+      ]
+    },
+    "Content Creation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "content creation",
+        "contentcreation"
+      ]
+    },
+    "PR & Media Relations": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "pr & media relations",
+        "pr&mediarelations"
+      ]
+    },
+    "Instructional Design": {
+      "category": "operational_workplace",
+      "aliases": [
+        "instructional design",
+        "instructionaldesign"
+      ]
+    },
+    "Content Development": {
+      "category": "operational_workplace",
+      "aliases": [
+        "content development",
+        "contentdevelopment"
+      ]
+    },
+    "EdTech Tools": {
+      "category": "operational_workplace",
+      "aliases": [
+        "edtech tools",
+        "edtechtools"
+      ]
+    },
+    "Pedagogy": {
+      "category": "operational_workplace",
+      "aliases": [
+        "pedagogy"
+      ]
+    },
+    "Agronomy": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "agronomy"
+      ]
+    },
+    "Soil Testing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "soil testing",
+        "soiltesting"
+      ]
+    },
+    "AgriTech Tools": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "agritech tools",
+        "agritechtools"
+      ]
+    },
+    "Farm Operations": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "farm operations",
+        "farmoperations"
+      ]
+    },
+    "Crop Science": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "crop science",
+        "cropscience"
+      ]
+    },
+    "Environmental Impact Assessment": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "environmental impact assessment",
+        "environmentalimpactassessment"
+      ]
+    },
+    "ESG Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "esg analysis",
+        "esganalysis"
+      ]
+    },
+    "Sustainability Metrics": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "sustainability metrics",
+        "sustainabilitymetrics"
+      ]
+    },
+    "Waste Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "waste management",
+        "wastemanagement"
+      ]
+    },
+    "Battery Management Systems": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "battery management systems",
+        "batterymanagementsystems"
+      ]
+    },
+    "EV Technology": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ev technology",
+        "evtechnology"
+      ]
+    },
+    "Aerodynamics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "aerodynamics"
+      ]
+    },
+    "Flight Systems": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "flight systems",
+        "flightsystems"
+      ]
+    },
+    "Avionics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "avionics"
+      ]
+    },
+    "Kinematics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "kinematics"
+      ]
+    },
+    "Sensors": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "sensors"
+      ]
+    },
+    "Supply Chain Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "supply chain management",
+        "supplychainmanagement"
+      ]
+    },
+    "Inventory Optimization": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "inventory optimization",
+        "inventoryoptimization"
+      ]
+    },
+    "ERP (SAP/Oracle)": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "erp (sap/oracle)",
+        "erp(sap/oracle)"
+      ]
+    },
+    "Logistics Planning": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "logistics planning",
+        "logisticsplanning"
+      ]
+    },
+    "E-Commerce Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "e-commerce management",
+        "e-commercemanagement"
+      ]
+    },
+    "Catalog Management": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "catalog management",
+        "catalogmanagement"
+      ]
+    },
+    "Event Planning": {
+      "category": "operational_workplace",
+      "aliases": [
+        "event planning",
+        "eventplanning"
+      ]
+    },
+    "Customer Relations": {
+      "category": "operational_workplace",
+      "aliases": [
+        "customer relations",
+        "customerrelations"
+      ]
+    },
+    "Hotel Operations": {
+      "category": "operational_workplace",
+      "aliases": [
+        "hotel operations",
+        "hoteloperations"
+      ]
+    },
+    "Hospitality Management": {
+      "category": "operational_workplace",
+      "aliases": [
+        "hospitality management",
+        "hospitalitymanagement"
+      ]
+    },
+    "Community Outreach": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "community outreach",
+        "communityoutreach"
+      ]
+    },
+    "Policy Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "policy research",
+        "policyresearch"
+      ]
+    },
+    "Grant Writing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "grant writing",
+        "grantwriting"
+      ]
+    },
+    "Social Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "social research",
+        "socialresearch"
+      ]
+    },
+    "Statistical Modeling": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "statistical modeling",
+        "statisticalmodeling"
+      ]
+    },
+    "Laboratory Research": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "laboratory research",
+        "laboratoryresearch"
+      ]
+    },
+    "Network Architecture": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "network architecture",
+        "networkarchitecture"
+      ]
+    },
+    "Wireless Protocols": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "wireless protocols",
+        "wirelessprotocols"
+      ]
+    },
+    "5G Systems": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "5g systems",
+        "5gsystems"
+      ]
+    },
+    "RF Engineering": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "rf engineering",
+        "rfengineering"
+      ]
+    },
+    "Semiconductor Physics": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "semiconductor physics",
+        "semiconductorphysics"
+      ]
+    },
+    "Fashion Illustration": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "fashion illustration",
+        "fashionillustration"
+      ]
+    },
+    "Textile Design": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "textile design",
+        "textiledesign"
+      ]
+    },
+    "Garment Construction": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "garment construction",
+        "garmentconstruction"
+      ]
+    },
+    "Food Safety (HACCP)": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "food safety (haccp)",
+        "foodsafety(haccp)"
+      ]
+    },
+    "Food Processing": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "food processing",
+        "foodprocessing"
+      ]
+    },
+    "Quality Assurance": {
+      "category": "operational_workplace",
+      "aliases": [
+        "quality assurance",
+        "qualityassurance"
+      ]
+    },
+    "Nutritional Analysis": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "nutritional analysis",
+        "nutritionalanalysis"
+      ]
+    },
+    "Solar PV System Design": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "solar pv system design",
+        "solarpvsystemdesign"
+      ]
+    },
+    "Energy Modeling": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "energy modeling",
+        "energymodeling"
+      ]
+    },
+    "Power Systems": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "power systems",
+        "powersystems"
+      ]
+    },
+    "Public Policy Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "public policy analysis",
+        "publicpolicyanalysis"
+      ]
+    },
+    "Data Collection": {
+      "category": "operational_workplace",
+      "aliases": [
+        "data collection",
+        "datacollection"
+      ]
+    },
+    "Report Writing": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "report writing",
+        "reportwriting"
+      ]
+    },
+    "Policy Evaluation": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "policy evaluation",
+        "policyevaluation"
+      ]
+    },
+    "Frontier Tech Research": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "frontier tech research",
+        "frontiertechresearch"
+      ]
+    },
+    "Deep Tech Analysis": {
+      "category": "domain_project_addressable",
+      "aliases": [
+        "deep tech analysis",
+        "deeptechanalysis"
+      ]
+    },
+    "Artificial Intelligence": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "ai",
+        "artificial intelligence",
+        "artificial-intelligence",
+        "ai/ml",
+        "artificial general intelligence"
+      ]
+    },
+    "Prompt Engineering": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "prompt engineering",
+        "prompt-engineering",
+        "prompt design",
+        "prompt optimization",
+        "llm prompt engineering",
+        "prompting"
+      ]
+    },
+    "Generative AI": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "genai",
+        "generative ai",
+        "gen-ai",
+        "generative artificial intelligence"
+      ]
+    },
+    "RAG": {
+      "category": "technical_project_addressable",
+      "aliases": [
+        "rag",
+        "retrieval augmented generation",
+        "retrieval-augmented generation"
+      ]
+    }
+  },
+  "broad_competencies": {
+    "Frontend Development": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Vue.js",
+        "Next.js",
+        "Responsive Design"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "React",
+            "Angular",
+            "Vue.js",
+            "Next.js"
+          ]
+        },
+        {
+          "requires_all": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
+        },
+        {
+          "requires_all": [
+            "HTML",
+            "CSS",
+            "TypeScript"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_all": [
+            "HTML",
+            "CSS"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "JavaScript"
+          ],
+          "reason": "Markup and styling foundation (HTML, CSS) is covered, but interactive client scripting (JavaScript) or modern UI framework is missing."
+        },
+        {
+          "requires_any": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "HTML",
+            "CSS"
+          ],
+          "reason": "Client scripting language present, but markup and layout foundation (HTML, CSS) is missing."
+        }
+      ]
+    },
+    "Backend Development": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "Django",
+        "Flask",
+        "Spring Boot",
+        ".NET",
+        "Python",
+        "Java",
+        "Go",
+        "SQL"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "Node.js",
+            "Express.js",
+            "FastAPI",
+            "Django",
+            "Flask",
+            "Spring Boot",
+            ".NET"
+          ]
+        },
+        {
+          "requires_all": [
+            "Python",
+            "SQL"
+          ]
+        },
+        {
+          "requires_all": [
+            "Java",
+            "SQL"
+          ]
+        },
+        {
+          "requires_all": [
+            "Go",
+            "SQL"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Python",
+            "Java",
+            "Go",
+            "C#",
+            "Node.js",
+            "PHP",
+            "Ruby"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "FastAPI",
+            "Django",
+            "Spring Boot",
+            "SQL"
+          ],
+          "reason": "Backend programming language present, but dedicated backend framework or database integration is missing."
+        }
+      ]
+    },
+    "Full Stack Development": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Frontend Development",
+        "Backend Development",
+        "React",
+        "Angular",
+        "Vue.js",
+        "Node.js",
+        "Django",
+        "FastAPI",
+        "Spring Boot",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "full_rules": [
+        {
+          "requires_all": [
+            "Frontend Development",
+            "Backend Development"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "React",
+            "Angular",
+            "Vue.js",
+            "Next.js",
+            "Frontend Development"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "Node.js",
+            "Backend Development"
+          ],
+          "reason": "Frontend application tier covered, but backend server/API competency is missing."
+        },
+        {
+          "requires_any": [
+            "Node.js",
+            "Express.js",
+            "FastAPI",
+            "Django",
+            "Flask",
+            "Spring Boot",
+            ".NET",
+            "Backend Development"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "React",
+            "Frontend Development"
+          ],
+          "reason": "Backend server tier covered, but frontend client-side UI competency is missing."
+        }
+      ]
+    },
+    "Database Management": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Database Design"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "MySQL",
+            "PostgreSQL",
+            "MongoDB",
+            "Redis",
+            "Database Design",
+            "SQL"
+          ]
+        }
+      ],
+      "partial_rules": []
+    },
+    "Deep Learning": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "TensorFlow",
+        "PyTorch",
+        "Keras",
+        "Neural Networks"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "TensorFlow",
+            "PyTorch",
+            "Keras",
+            "Neural Networks"
+          ]
+        }
+      ],
+      "partial_rules": []
+    },
+    "Machine Learning": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "Feature Engineering",
+        "Model Evaluation"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "Scikit-learn",
+            "TensorFlow",
+            "PyTorch",
+            "Machine Learning"
+          ]
+        }
+      ],
+      "partial_rules": []
+    },
+    "DevOps": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "full_rules": [
+        {
+          "requires_all": [
+            "Docker",
+            "CI/CD"
+          ]
+        },
+        {
+          "requires_all": [
+            "Docker",
+            "Kubernetes"
+          ]
+        },
+        {
+          "requires_any": [
+            "DevOps"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Docker",
+            "Kubernetes",
+            "CI/CD"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "CI/CD",
+            "Kubernetes"
+          ],
+          "reason": "Infrastructure component present, but complete continuous delivery and orchestration pipeline is missing."
+        }
+      ]
+    },
+    "Mobile Application Development": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Flutter",
+        "Dart",
+        "Android Development",
+        "iOS Development",
+        "React Native",
+        "Kotlin",
+        "Swift"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "Android Development",
+            "iOS Development",
+            "React Native",
+            "Mobile Application Development"
+          ]
+        },
+        {
+          "requires_all": [
+            "Flutter",
+            "Dart"
+          ]
+        },
+        {
+          "requires_any": [
+            "Flutter"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Dart"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "Flutter"
+          ],
+          "reason": "Dart programming language known, but Flutter mobile UI SDK is missing."
+        }
+      ]
+    },
+    "Cross-Platform Mobile Development": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Flutter",
+        "Dart",
+        "React Native",
+        "Cross-Platform Mobile Development"
+      ],
+      "full_rules": [
+        {
+          "requires_all": [
+            "Flutter",
+            "Dart"
+          ]
+        },
+        {
+          "requires_any": [
+            "Flutter",
+            "React Native",
+            "Cross-Platform Mobile Development"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Dart"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "Flutter"
+          ],
+          "reason": "Dart language known, but mobile cross-platform framework (Flutter) is missing."
+        }
+      ]
+    },
+    "Cloud Computing": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Cloud Computing"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "AWS",
+            "Azure",
+            "Google Cloud",
+            "Cloud Computing"
+          ]
+        }
+      ],
+      "partial_rules": []
+    },
+    "Data Analytics": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Data Analytics",
+        "Python"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "Power BI",
+            "Tableau",
+            "Pandas",
+            "Data Analytics"
+          ]
+        },
+        {
+          "requires_all": [
+            "Python",
+            "SQL"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Microsoft Excel"
+          ],
+          "score": 0.4,
+          "missing_subskills": [
+            "SQL",
+            "Python",
+            "Power BI"
+          ],
+          "reason": "Spreadsheet software present (Excel), but programming or BI data analysis tools are missing."
+        }
+      ]
+    },
+    "Software Engineering": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Data Structures",
+        "Algorithms",
+        "Object-Oriented Programming",
+        "Software Development"
+      ],
+      "full_rules": [
+        {
+          "requires_all": [
+            "Data Structures",
+            "Algorithms"
+          ]
+        },
+        {
+          "requires_any": [
+            "Software Development",
+            "Object-Oriented Programming"
+          ]
+        }
+      ],
+      "partial_rules": [
+        {
+          "requires_any": [
+            "Data Structures",
+            "Algorithms"
+          ],
+          "score": 0.5,
+          "missing_subskills": [
+            "Object-Oriented Programming"
+          ],
+          "reason": "Foundational data structures/algorithms present, but full software engineering paradigms require object-oriented design."
+        }
+      ]
+    },
+    "Testing & Debugging": {
+      "category": "technical_project_addressable",
+      "component_skills": [
+        "Unit Testing",
+        "Integration Testing",
+        "Debugging",
+        "API Testing"
+      ],
+      "full_rules": [
+        {
+          "requires_any": [
+            "Unit Testing",
+            "Integration Testing",
+            "Debugging",
+            "API Testing"
+          ]
+        }
+      ],
+      "partial_rules": []
+    }
+  },
+  "non_interchangeable_rules": [
+    {
+      "name": "sibling_frontend_frameworks",
+      "skills": [
+        "React",
+        "Angular",
+        "Vue.js",
+        "Next.js"
+      ],
+      "reason": "Frontend frameworks have distinct component models, life cycles, and toolchains; knowing one framework does not satisfy another."
+    },
+    {
+      "name": "container_vs_orchestration",
+      "skills": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "reason": "Docker provides container runtime and images; Kubernetes is a distributed cluster orchestrator. Docker does not satisfy Kubernetes."
+    },
+    {
+      "name": "vcs_vs_cicd",
+      "skills": [
+        "Git",
+        "CI/CD"
+      ],
+      "reason": "Git provides source version control; CI/CD requires build/test/deploy automation pipelines. Git does not satisfy CI/CD."
+    },
+    {
+      "name": "programming_language_vs_domain_ai",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Data Science"
+      ],
+      "reason": "Knowing a programming language does not automatically prove knowledge of machine learning theory, algorithms, or statistical modeling."
+    },
+    {
+      "name": "programming_language_vs_testing",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "JavaScript",
+        "TypeScript",
+        "Unit Testing",
+        "Integration Testing",
+        "Debugging"
+      ],
+      "reason": "Knowing a programming language does not automatically prove proficiency in automated unit testing, test design, or systematic debugging."
+    },
+    {
+      "name": "office_tools_vs_advanced_analytics",
+      "skills": [
+        "Microsoft Excel",
+        "Machine Learning",
+        "Deep Learning",
+        "Data Science"
+      ],
+      "reason": "Spreadsheet software contributes to reporting but does not satisfy advanced data science or machine learning."
+    },
+    {
+      "name": "distinct_behavioral_competencies",
+      "skills": [
+        "Communication",
+        "Teamwork",
+        "Leadership",
+        "Problem Solving",
+        "Time Management"
+      ],
+      "reason": "Behavioral competencies are distinct interpersonal traits and must be assessed independently."
+    }
+  ],
+  "direct_equivalences": [
+    [
+      "Object-Oriented Programming",
+      "OOP"
+    ],
+    [
+      "Data Structures",
+      "DSA"
+    ],
+    [
+      "Data Analytics",
+      "Data Analysis"
+    ],
+    [
+      "Software Development",
+      "Software Engineering"
+    ],
+    [
+      "Mobile Application Development",
+      "Mobile Development"
+    ]
+  ],
+  "patterns": [
+    {
+      "pattern": "\\b(?:python|java|javascript|typescript|react|angular|vue|next|node|express|fastapi|django|flask|spring|dotnet|php|ruby|golang|rust|kotlin|swift|flutter|dart|sql|mysql|postgres|mongo|redis|firebase|tensorflow|pytorch|keras|scikit|sklearn|machine learning|deep learning|nlp|computer vision|data science|power bi|tableau|aws|azure|gcp|docker|kubernetes|git|ci/cd|cicd|linux|deployment|rest api|graphql|html|css|cybersecurity|cloud computing|devops|unit test|integration test|debugging|api testing|software development|oop|data structures|algorithms)\\b",
+      "category": "technical_project_addressable"
+    },
+    {
+      "pattern": "\\b(?:financial model|business analytic|healthcare analytic|supply chain|gis|autocad|solidworks|embedded system|robotics|industrial automation|network admin|data visualization)\\b",
+      "category": "domain_project_addressable"
+    },
+    {
+      "pattern": "\\b(?:excel|ms office|basic ms office|data entry|documentation|reporting|process management|system monitoring|computer skill|troubleshooting|customer handling|process compliance|safety|shift work|shift operations)\\b",
+      "category": "operational_workplace"
+    },
+    {
+      "pattern": "\\b(?:communication|teamwork|leadership|collaboration|time management|attention to detail|adaptability|discipline|punctuality|critical thinking|problem solving|willingness to learn|under pressure)\\b",
+      "category": "soft_skill"
+    },
+    {
+      "pattern": "\\b(?:b\\.tech|b\\.e|mca|bca|mba|any graduate|graduation year|age requirement|location eligibility|work authorization)\\b",
+      "category": "eligibility_non_skill"
+    }
+  ],
+  "unknown_fallback": {
+    "category": "unknown",
+    "project_eligible": false,
+    "learning_source_allowed": false,
+    "recommended_skill": true,
+    "classification_confidence": 0.4,
+    "classification_source": "unknown"
+  }
+}
